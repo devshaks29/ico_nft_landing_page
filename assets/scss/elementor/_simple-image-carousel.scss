@@ -1,0 +1,113 @@
+.ova-simple-image-carousel {
+	.simple-image-carousel {
+        .item {
+	        .simple-image-carousel-img {
+				border-radius: 14px;
+			}
+			.caption {
+				transition: all .3s ease; 
+				display: inline-block;
+				direction: ltr; 
+				padding-top: 15px;
+				font-size: 24px; 
+				line-height: 29px;
+				color: #fff; 
+				text-align: left;
+			}
+	    }
+	}
+
+	&.v2 {
+		.simple-image-carousel {
+	        .item {
+	        	position: relative;
+		        .simple-image-carousel-img {
+		        	position: relative;
+					border-radius: 0;
+					&:before {
+						transition: all .3s ease;
+						opacity: 0; 
+						position: absolute;
+						top: 0;
+						left: 0;
+						width: 100%;
+						height: 100%;
+						content: "";
+						background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.6) 100%);
+					}
+				}
+				.caption {
+					position: absolute;
+					bottom: 0px;
+					left: 20px;
+					opacity: 0;  
+					padding-top: 0;
+					font-size: 20px; 
+					.line {
+						display: inline-block;
+						content: ""; 
+						width: 22px;
+						height: 4px;
+						background-color: #c7ff00; 
+					}
+				}
+
+				&:hover {
+					.caption {
+						transition: all .3s ease;
+						opacity: 1; 
+						bottom: 22px;
+					}
+					.simple-image-carousel-img {
+						&:before {
+							transition: all .3s ease;
+							opacity: 1; 
+						}
+					}
+				}
+		    }
+		}
+	}
+}
+
+
+// for backdrop filter section
+.ova-backdrop-filter {
+	backdrop-filter: blur(30px);
+	@media screen and (max-width: 1024px) {
+	   backdrop-filter: unset;
+	}
+}
+
+// custom css main menu
+.ova-custom-menu {
+	.main-navigation {
+      	ul.menu {
+			li {
+				&:before {
+					opacity: 0; 
+					position: absolute;
+					content: "";
+					bottom: -34px;
+					left: calc(50% - 2px);
+					width: 2px;
+					height: 26px;
+					background-color: #c7ff00;
+					@media (max-width: 1024px) {
+						content: none;
+					}
+				}
+				&:hover {
+					&:before{
+						opacity: 1; 
+					}
+				}
+			}
+		}
+	}
+}
+
+// ova overfloww hidden
+.ova-overflow-hidden {
+	overflow: hidden;
+}

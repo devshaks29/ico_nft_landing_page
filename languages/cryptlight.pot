@@ -1,0 +1,4753 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: cryptlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-02-09 04:25+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.5.8; wp-5.8.3\n"
+"X-Domain: cryptlight"
+
+#: elementor/widgets/road-map.php:888 elementor/widgets/road-map.php:985
+#: elementor/widgets/boxes-list.php:133
+msgid " - "
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:1685
+msgid " 0"
+msgstr ""
+
+#: template-parts/parts/meta.php:18
+msgid " 0 Comments"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:1686 template-parts/parts/meta.php:19
+msgid " 1 Comment"
+msgstr ""
+
+#: elementor/widgets/simple-image-box.php:80
+msgid " Fantasy world in your eyes."
+msgstr ""
+
+#: elementor/widgets/author-box.php:55
+#, php-format
+msgid ""
+"\"50% of all sales will go directly towards projects for poor artists around "
+"the world who have a burning passion for art, so we need support of all you."
+"\""
+msgstr ""
+
+#: elementor/widgets/button-download.php:126
+#: elementor/widgets/button-download.php:130
+#: elementor/widgets/button-download.php:134
+#: elementor/widgets/image-gallery.php:83
+#: elementor/widgets/image-gallery.php:87
+#: elementor/widgets/image-gallery.php:91
+#: elementor/widgets/image-gallery.php:95
+msgid "#"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:85 elementor/widgets/boxes-list.php:97
+#: elementor/widgets/boxes-list.php:103 elementor/widgets/boxes-list.php:109
+#: elementor/widgets/boxes-list.php:115 elementor/widgets/boxes-list.php:121
+msgid "$0.9009/token"
+msgstr ""
+
+#. 1: plugin name.
+#: install-resource/class-tgm-plugin-activation.php:3594
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#. 1: plugin name.
+#: install-resource/class-tgm-plugin-activation.php:3602
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: elementor/widgets/download-file.php:114
+msgid "(English)"
+msgstr ""
+
+#: elementor/widgets/download-file.php:83
+msgid "-2021-"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:1306
+#: elementor/widgets/blog-slider.php:1696
+msgid "..."
+msgstr ""
+
+#: elementor/widgets/road-map.php:698 elementor/widgets/road-map.php:768
+msgid "01."
+msgstr ""
+
+#: elementor/widgets/road-map.php:774
+msgid "02."
+msgstr ""
+
+#: elementor/widgets/road-map.php:780
+msgid "03."
+msgstr ""
+
+#: elementor/widgets/road-map.php:786
+msgid "04."
+msgstr ""
+
+#: elementor/widgets/card-image.php:121 elementor/widgets/icon-list.php:119
+#: elementor/widgets/icon-list.php:189 elementor/widgets/card-token.php:119
+msgid "1"
+msgstr ""
+
+#: elementor/widgets/progress.php:98
+msgid "1,450 Tokens"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:185
+msgid "10"
+msgstr ""
+
+#: elementor/widgets/details.php:193
+msgid "10%"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:163
+msgid "11"
+msgstr ""
+
+#: elementor/widgets/road-map.php:873 elementor/widgets/road-map.php:970
+msgid "15%"
+msgstr ""
+
+#: elementor/widgets/progress.php:127
+msgid "150,000 Tokens"
+msgstr ""
+
+#: elementor/widgets/details.php:181
+msgid "18%"
+msgstr ""
+
+#: elementor/widgets/card-image.php:122 elementor/widgets/icon-list.php:120
+#: elementor/widgets/icon-list.php:190 elementor/widgets/card-token.php:120
+msgid "2"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:191
+msgid "20"
+msgstr ""
+
+#: elementor/widgets/road-map.php:867 elementor/widgets/road-map.php:964
+msgid "20%"
+msgstr ""
+
+#: elementor/widgets/road-map.php:171 elementor/widgets/road-map.php:325
+#: elementor/widgets/road-map_advanced.php:145
+msgid "2021-01-01"
+msgstr ""
+
+#: elementor/widgets/road-map.php:847 elementor/widgets/road-map.php:944
+msgid "2021-01-16"
+msgstr ""
+
+#: elementor/widgets/road-map.php:848 elementor/widgets/road-map.php:945
+msgid "2021-02-15"
+msgstr ""
+
+#: elementor/widgets/road-map.php:146 elementor/widgets/road-map.php:331
+#: elementor/widgets/road-map.php:1104
+#: elementor/widgets/road-map_advanced.php:152
+#: elementor/widgets/road-map-slider.php:89
+#: elementor/widgets/road-map-2.php:186
+msgid "2021-03-01"
+msgstr ""
+
+#: elementor/widgets/boxes-list.php:94 elementor/widgets/boxes-list.php:100
+#: elementor/widgets/boxes-list.php:106 elementor/widgets/boxes-list.php:112
+#: elementor/widgets/boxes-list.php:118
+msgid "2021-03-15"
+msgstr ""
+
+#: elementor/widgets/road-map.php:853 elementor/widgets/road-map.php:950
+msgid "2021-03-16"
+msgstr ""
+
+#: elementor/widgets/road-map.php:854 elementor/widgets/road-map.php:951
+msgid "2021-04-15"
+msgstr ""
+
+#: elementor/widgets/road-map.php:151 elementor/widgets/road-map.php:337
+#: elementor/widgets/road-map.php:1109
+#: elementor/widgets/road-map_advanced.php:159
+#: elementor/widgets/road-map-slider.php:94
+#: elementor/widgets/road-map-2.php:192
+msgid "2021-05-01"
+msgstr ""
+
+#: elementor/widgets/road-map.php:859 elementor/widgets/road-map.php:956
+msgid "2021-05-16"
+msgstr ""
+
+#: elementor/widgets/road-map.php:860 elementor/widgets/road-map.php:957
+msgid "2021-06-15"
+msgstr ""
+
+#: elementor/widgets/road-map.php:156 elementor/widgets/road-map.php:493
+#: elementor/widgets/road-map.php:1114
+#: elementor/widgets/road-map_advanced.php:166
+#: elementor/widgets/road-map-slider.php:99
+#: elementor/widgets/road-map-2.php:198
+msgid "2021-07-01"
+msgstr ""
+
+#: elementor/widgets/road-map.php:865 elementor/widgets/road-map.php:962
+msgid "2021-07-16"
+msgstr ""
+
+#: elementor/widgets/road-map.php:161 elementor/widgets/road-map.php:499
+#: elementor/widgets/road-map.php:1119
+#: elementor/widgets/road-map_advanced.php:173
+#: elementor/widgets/road-map-slider.php:104
+msgid "2021-09-01"
+msgstr ""
+
+#: elementor/widgets/road-map.php:866 elementor/widgets/road-map.php:963
+#: elementor/widgets/boxes-list.php:95 elementor/widgets/boxes-list.php:101
+#: elementor/widgets/boxes-list.php:107 elementor/widgets/boxes-list.php:113
+#: elementor/widgets/boxes-list.php:119
+msgid "2021-09-15"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:204
+msgid "2021-10-01"
+msgstr ""
+
+#: elementor/widgets/road-map.php:871 elementor/widgets/road-map.php:968
+msgid "2021-10-16"
+msgstr ""
+
+#: elementor/widgets/road-map.php:166 elementor/widgets/road-map.php:655
+#: elementor/widgets/road-map.php:1124
+#: elementor/widgets/road-map_advanced.php:180
+#: elementor/widgets/road-map-slider.php:109
+msgid "2021-11-01"
+msgstr ""
+
+#: elementor/widgets/road-map.php:872 elementor/widgets/road-map.php:969
+msgid "2021-12-15"
+msgstr ""
+
+#: elementor/widgets/road-map.php:661
+#: elementor/widgets/road-map_advanced.php:187
+#: elementor/widgets/road-map-slider.php:114
+#: elementor/widgets/road-map-2.php:210
+msgid "2022-01-01"
+msgstr ""
+
+#: elementor/widgets/road-map.php:667
+#: elementor/widgets/road-map_advanced.php:194
+#: elementor/widgets/road-map-slider.php:119
+msgid "2022-03-01"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:216
+msgid "2022-04-01"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:124
+msgid "2022-05-01"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:129
+msgid "2022-07-01"
+msgstr ""
+
+#: elementor/widgets/details.php:185
+msgid "22%"
+msgstr ""
+
+#: elementor/widgets/details.php:189
+msgid "25%"
+msgstr ""
+
+#: elementor/widgets/details.php:177 elementor/widgets/text-box.php:49
+msgid "28%"
+msgstr ""
+
+#: elementor/widgets/card-image.php:123 elementor/widgets/icon-list.php:121
+#: elementor/widgets/icon-list.php:191 elementor/widgets/card-token.php:121
+msgid "3"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:197
+msgid "30"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:192
+msgid "4"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:203
+msgid "40"
+msgstr ""
+
+#: elementor/widgets/road-map.php:861 elementor/widgets/road-map.php:958
+msgid "40%"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:209
+msgid "50"
+msgstr ""
+
+#: elementor/widgets/road-map.php:855 elementor/widgets/road-map.php:952
+msgid "50%"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:215
+msgid "60"
+msgstr ""
+
+#: elementor/widgets/road-map.php:826 elementor/widgets/road-map.php:849
+#: elementor/widgets/road-map.php:923 elementor/widgets/road-map.php:946
+msgid "67%"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:76
+msgid "67% Bonus"
+msgstr ""
+
+#: elementor/widgets/boxes-list.php:96 elementor/widgets/boxes-list.php:102
+#: elementor/widgets/boxes-list.php:108 elementor/widgets/boxes-list.php:114
+#: elementor/widgets/boxes-list.php:120
+#, php-format
+msgid "67% bonus"
+msgstr ""
+
+#: elementor/widgets/details.php:75
+msgid "900.0000 ICC (9%)"
+msgstr ""
+
+#: inc/class-main.php:109
+msgctxt ": on or off"
+msgid "on"
+msgstr ""
+
+#. Author of the theme
+msgid "<a href=\"https://themeforest.net/user/ovatheme\">Ovatheme</a>"
+msgstr ""
+
+#: elementor/widgets/author-box.php:87
+msgid "_CEO"
+msgstr ""
+
+#: elementor/widgets/countdown.php:334
+msgid "Actions After Expire"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2811
+msgid "Activate"
+msgstr ""
+
+#. %2$s: plugin name in screen reader markup
+#: install-resource/class-tgm-plugin-activation.php:2699
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2406
+#: elementor/widgets/road-map.php:3604 elementor/widgets/road-map.php:3735
+#: elementor/widgets/road-map-slider.php:1012
+#: elementor/widgets/blog-slider.php:1516
+msgid "Active"
+msgstr ""
+
+#: inc/class-elementor.php:1228 inc/class-elementor.php:1546
+msgid "Active Background "
+msgstr ""
+
+#: elementor/widgets/chart.php:69
+msgid "Add unique ID for chart."
+msgstr ""
+
+#: elementor/widgets/road-map.php:716 elementor/widgets/details.php:154
+#: elementor/widgets/boxes-list.php:82
+msgid "Add Your Description"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:248 elementor/widgets/road-map-slider.php:66
+msgid "Add Your Description Text Here"
+msgstr ""
+
+#: elementor/widgets/heading.php:55 elementor/widgets/heading.php:75
+msgid "Add Your Heading"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:239
+msgid "Add Your Heading Text Here"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:91
+msgid "Add Your Job"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:84
+msgid "Add Your Job Description"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:75
+msgid "Add Your Job Title"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:82 elementor/widgets/team-slider.php:66
+msgid "Add Your Name"
+msgstr ""
+
+#: elementor/widgets/road-map.php:707 elementor/widgets/details.php:145
+#: elementor/widgets/countdown.php:393 elementor/widgets/boxes-list.php:73
+msgid "Add Your Title"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:147
+#: elementor/widgets/simple-image-carousel.php:147
+#: elementor/widgets/road-map-slider.php:142
+#: elementor/widgets/team-slider.php:267 elementor/widgets/blog-slider.php:172
+msgid "Additional Options"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:753 elementor/widgets/heading.php:175
+#: elementor/widgets/button.php:93
+msgid "After"
+msgstr ""
+
+#: elementor/widgets/countdown.php:599 elementor/widgets/download-file.php:455
+msgid "After Options"
+msgstr ""
+
+#: inc/class-elementor.php:144 elementor/widgets/card.php:116
+#: elementor/widgets/sale-token.php:92 elementor/widgets/sale-token.php:122
+#: elementor/widgets/road-map.php:995 elementor/widgets/road-map.php:1607
+#: elementor/widgets/road-map.php:2069 elementor/widgets/road-map.php:3108
+#: elementor/widgets/icon-list.php:504 elementor/widgets/details.php:82
+#: elementor/widgets/details.php:112 elementor/widgets/details.php:747
+#: elementor/widgets/video-popup.php:184
+#: elementor/widgets/button-download.php:67 elementor/widgets/countdown.php:897
+#: elementor/widgets/countdown.php:1122 elementor/widgets/countdown.php:1249
+#: elementor/widgets/heading.php:129 elementor/widgets/chart.php:253
+#: elementor/widgets/simple-image-box.php:105
+#: elementor/widgets/boxes-list.php:152 elementor/widgets/header-banner.php:286
+#: elementor/widgets/logo.php:77 elementor/widgets/text-box.php:65
+#: elementor/widgets/menu-nav.php:248 elementor/widgets/team-slider.php:417
+#: elementor/widgets/line.php:79 elementor/widgets/button.php:105
+msgid "Alignment"
+msgstr ""
+
+#: elementor/widgets/progress.php:396
+msgid "Alignment List"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:3595
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:3603
+msgid "All installations have been completed."
+msgstr ""
+
+#. 1: dashboard link.
+#: install-resource/class-tgm-plugin-activation.php:401
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: elementor/widgets/road-map.php:544 elementor/widgets/road-map.php:656
+#: elementor/widgets/road-map_advanced.php:182
+msgid "Alpha test"
+msgstr ""
+
+#. 1: plugin name, 2: error message.
+#: install-resource/class-tgm-plugin-activation.php:3586
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: elementor/widgets/road-map.php:102 elementor/widgets/road-map.php:281
+#: elementor/widgets/road-map.php:449 elementor/widgets/road-map.php:611
+#: elementor/widgets/road-map.php:723 elementor/widgets/road-map.php:1060
+#: elementor/widgets/road-map_advanced.php:101
+#: elementor/widgets/road-map-2.php:141
+msgid "Animation Content"
+msgstr ""
+
+#: elementor/widgets/road-map.php:242 elementor/widgets/road-map.php:410
+#: elementor/widgets/road-map.php:572
+msgid "Animation Date"
+msgstr ""
+
+#: elementor/widgets/road-map.php:127 elementor/widgets/road-map.php:267
+#: elementor/widgets/road-map.php:306 elementor/widgets/road-map.php:435
+#: elementor/widgets/road-map.php:474 elementor/widgets/road-map.php:597
+#: elementor/widgets/road-map.php:636 elementor/widgets/road-map.php:748
+#: elementor/widgets/road-map.php:1085
+#: elementor/widgets/road-map_advanced.php:126
+#: elementor/widgets/road-map-2.php:166
+msgid "Animation Delay"
+msgstr ""
+
+#: elementor/widgets/road-map.php:110 elementor/widgets/road-map.php:250
+#: elementor/widgets/road-map.php:289 elementor/widgets/road-map.php:418
+#: elementor/widgets/road-map.php:457 elementor/widgets/road-map.php:580
+#: elementor/widgets/road-map.php:619 elementor/widgets/road-map.php:731
+#: elementor/widgets/road-map.php:1068
+#: elementor/widgets/road-map_advanced.php:109
+#: elementor/widgets/road-map-2.php:149
+msgid "Animation Duration"
+msgstr ""
+
+#: elementor/widgets/road-map.php:382 elementor/widgets/road-map.php:494
+#: elementor/widgets/road-map_advanced.php:168
+msgid "App beta test"
+msgstr ""
+
+#: inc/class-customize.php:486
+msgid "Archive"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs.php:35
+msgid "Archive by date"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs.php:40
+msgid "Archive by month"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs.php:115
+msgid "Archive by tag"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs.php:44
+msgid "Archive by year"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs.php:121
+msgid "Articles posted by"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:120
+msgid "Artist"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2567
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:106
+msgid "Ascending"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:64
+msgid "Audio Options"
+msgstr ""
+
+#: elementor/widgets/author-box.php:21
+msgid "Author Box"
+msgstr ""
+
+#: elementor/widgets/icon.php:138 elementor/widgets/video-popup.php:99
+#: elementor/widgets/team-slider-2.php:211
+#: elementor/widgets/simple-image-carousel.php:223
+#: elementor/widgets/road-map-slider.php:196 elementor/widgets/video.php:180
+#: elementor/widgets/team-slider.php:331 elementor/widgets/blog-slider.php:236
+msgid "Autoplay"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:225
+#: elementor/widgets/simple-image-carousel.php:237
+#: elementor/widgets/road-map-slider.php:210
+#: elementor/widgets/team-slider.php:345 elementor/widgets/blog-slider.php:250
+msgid "Autoplay Speed"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:239
+msgid "AutoWidth"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2595
+msgid "Available version:"
+msgstr ""
+
+#: elementor/widgets/team.php:959 elementor/widgets/team-slider-2.php:303
+#: elementor/widgets/team-slider-2.php:911
+#: elementor/widgets/simple-image-box.php:190
+#: elementor/widgets/team-slider.php:541 elementor/widgets/team-slider.php:1287
+#: elementor/widgets/author-box.php:434
+msgid "Avatar"
+msgstr ""
+
+#: inc/class-elementor.php:184 inc/class-elementor.php:304
+#: inc/class-elementor.php:877 inc/class-elementor.php:1213
+#: inc/class-elementor.php:1532 elementor/widgets/card.php:159
+#: elementor/widgets/team.php:399 elementor/widgets/team.php:449
+#: elementor/widgets/team.php:818 elementor/widgets/team.php:853
+#: elementor/widgets/sale-token.php:313 elementor/widgets/sale-token.php:367
+#: elementor/widgets/sale-token.php:387 elementor/widgets/sale-token.php:497
+#: elementor/widgets/sale-token.php:528 elementor/widgets/road-map.php:1344
+#: elementor/widgets/road-map.php:1715 elementor/widgets/road-map.php:1974
+#: elementor/widgets/road-map.php:1995 elementor/widgets/road-map.php:2441
+#: elementor/widgets/road-map.php:2631 elementor/widgets/road-map.php:2662
+#: elementor/widgets/road-map.php:2738 elementor/widgets/road-map.php:3142
+#: elementor/widgets/road-map.php:3162 elementor/widgets/road-map.php:3578
+#: elementor/widgets/road-map.php:3623 elementor/widgets/road-map.php:3668
+#: elementor/widgets/road-map.php:3801 elementor/widgets/road-map.php:3832
+#: elementor/widgets/road-map.php:3941 elementor/widgets/road-map.php:3972
+#: elementor/widgets/icon.php:245 elementor/widgets/icon.php:265
+#: elementor/widgets/icon.php:376 elementor/widgets/icon.php:439
+#: elementor/widgets/icon.php:911 elementor/widgets/card-image.php:151
+#: elementor/widgets/card-image.php:171 elementor/widgets/card-image.php:294
+#: elementor/widgets/card-image.php:314 elementor/widgets/progress.php:339
+#: elementor/widgets/progress.php:492 elementor/widgets/progress.php:518
+#: elementor/widgets/progress.php:624 elementor/widgets/icon-list.php:370
+#: elementor/widgets/icon-list.php:401 elementor/widgets/icon-list.php:530
+#: elementor/widgets/icon-list.php:585 elementor/widgets/icon-list.php:766
+#: elementor/widgets/icon-list.php:968 elementor/widgets/icon-list.php:999
+#: elementor/widgets/details.php:161 elementor/widgets/details.php:274
+#: elementor/widgets/details.php:289 elementor/widgets/details.php:303
+#: elementor/widgets/details.php:324 elementor/widgets/details.php:353
+#: elementor/widgets/details.php:367 elementor/widgets/details.php:619
+#: elementor/widgets/details.php:667 elementor/widgets/details.php:772
+#: elementor/widgets/choice-language.php:138
+#: elementor/widgets/choice-language.php:171
+#: elementor/widgets/choice-language.php:376
+#: elementor/widgets/choice-language.php:409
+#: elementor/widgets/video-popup.php:266 elementor/widgets/video-popup.php:286
+#: elementor/widgets/button-download.php:164
+#: elementor/widgets/button-download.php:184
+#: elementor/widgets/button-download.php:458
+#: elementor/widgets/button-download.php:490
+#: elementor/widgets/countdown.php:415 elementor/widgets/countdown.php:586
+#: elementor/widgets/countdown.php:717 elementor/widgets/countdown.php:749
+#: elementor/widgets/countdown.php:791 elementor/widgets/countdown.php:1100
+#: elementor/widgets/menu-footer.php:80 elementor/widgets/menu-footer.php:178
+#: elementor/widgets/team-slider-2.php:731
+#: elementor/widgets/team-slider-2.php:780 elementor/widgets/icon-audio.php:113
+#: elementor/widgets/icon-audio.php:184
+#: elementor/widgets/simple-image-carousel.php:104
+#: elementor/widgets/boxes-list.php:186 elementor/widgets/boxes-list.php:206
+#: elementor/widgets/boxes-list.php:324 elementor/widgets/boxes-list.php:355
+#: elementor/widgets/road-map_advanced.php:281
+#: elementor/widgets/road-map_advanced.php:341
+#: elementor/widgets/road-map_advanced.php:397
+#: elementor/widgets/road-map_advanced.php:423
+#: elementor/widgets/road-map_advanced.php:472
+#: elementor/widgets/road-map_advanced.php:492
+#: elementor/widgets/text-box.php:110 elementor/widgets/text-box.php:130
+#: elementor/widgets/menu-nav.php:140 elementor/widgets/download-file.php:426
+#: elementor/widgets/download-file.php:611
+#: elementor/widgets/download-file.php:755
+#: elementor/widgets/download-file.php:786 elementor/widgets/card-token.php:149
+#: elementor/widgets/card-token.php:169 elementor/widgets/road-map-2.php:418
+#: elementor/widgets/road-map-2.php:655 elementor/widgets/team-slider.php:451
+#: elementor/widgets/team-slider.php:471 elementor/widgets/team-slider.php:964
+#: elementor/widgets/team-slider.php:995 elementor/widgets/team-slider.php:1111
+#: elementor/widgets/team-slider.php:1160 elementor/widgets/line.php:116
+#: elementor/widgets/blog-slider.php:352 elementor/widgets/blog-slider.php:375
+#: elementor/widgets/blog-slider.php:928 elementor/widgets/button.php:151
+#: elementor/widgets/button.php:182
+msgid "Background"
+msgstr ""
+
+#: inc/class-elementor.php:210 inc/class-elementor.php:330
+#: inc/class-elementor.php:905
+msgid "Background Active"
+msgstr ""
+
+#: elementor/widgets/card.php:148 elementor/widgets/card-token.php:132
+msgid "Background Card"
+msgstr ""
+
+#: elementor/widgets/card.php:245 elementor/widgets/card.php:335
+#: elementor/widgets/team.php:219 elementor/widgets/team.php:251
+#: elementor/widgets/team.php:287 elementor/widgets/team.php:341
+#: elementor/widgets/ico-crypto.php:142 elementor/widgets/video.php:313
+#: elementor/widgets/road-map-2.php:271 elementor/widgets/author-box.php:235
+#: elementor/widgets/author-box.php:267
+msgid "Background Color"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:282
+msgid "Background Color Not Done"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:120
+msgid "Background Cover Color"
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:293
+msgid "Background Dots"
+msgstr ""
+
+#: inc/class-elementor.php:1007 elementor/widgets/card.php:260
+#: elementor/widgets/card.php:273 elementor/widgets/card.php:286
+#: elementor/widgets/card.php:350 elementor/widgets/card.php:363
+#: elementor/widgets/card.php:376 elementor/widgets/road-map.php:1462
+#: elementor/widgets/road-map.php:1494 elementor/widgets/road-map.php:2944
+#: elementor/widgets/road-map.php:2980 elementor/widgets/icon.php:391
+#: elementor/widgets/icon.php:454 elementor/widgets/icon-list.php:1176
+#: elementor/widgets/icon-list.php:1207 elementor/widgets/heading.php:259
+#: elementor/widgets/heading.php:329 elementor/widgets/boxes-list.php:580
+#: elementor/widgets/road-map-slider.php:306
+#: elementor/widgets/road-map-slider.php:346
+#: elementor/widgets/road-map-slider.php:401
+#: elementor/widgets/road-map-slider.php:421
+#: elementor/widgets/road-map-slider.php:468
+#: elementor/widgets/road-map-slider.php:488
+#: elementor/widgets/road-map-slider.php:798
+#: elementor/widgets/road-map-slider.php:829
+#: elementor/widgets/road-map-slider.php:950
+#: elementor/widgets/road-map-slider.php:1000
+#: elementor/widgets/road-map-slider.php:1020
+#: elementor/widgets/blog-slider.php:959 elementor/widgets/blog-slider.php:1087
+#: elementor/widgets/blog-slider.php:1118
+#: elementor/widgets/blog-slider.php:1279
+#: elementor/widgets/blog-slider.php:1328
+#: elementor/widgets/blog-slider.php:1436
+#: elementor/widgets/blog-slider.php:1504
+#: elementor/widgets/blog-slider.php:1524 elementor/widgets/button.php:163
+#: elementor/widgets/button.php:194
+msgid "Background Gradient"
+msgstr ""
+
+#: inc/class-elementor.php:1021
+msgid "Background Gradient Active"
+msgstr ""
+
+#: inc/class-elementor.php:236 inc/class-elementor.php:356
+#: inc/class-elementor.php:1662 elementor/widgets/card.php:170
+msgid "Background Hover"
+msgstr ""
+
+#: elementor/widgets/menu-nav.php:153
+msgid "Background Item Hover"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1357 elementor/widgets/road-map.php:1728
+#: elementor/widgets/road-map-2.php:432 elementor/widgets/road-map-2.php:669
+msgid "Background Not Done"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1369 elementor/widgets/road-map-2.php:445
+msgid "Background Not Done In"
+msgstr ""
+
+#: elementor/widgets/team.php:546
+msgid "Background Overlay"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:123
+msgid "Background Size"
+msgstr ""
+
+#: elementor/widgets/heading.php:62 elementor/widgets/heading.php:316
+msgid "Background Title"
+msgstr ""
+
+#: elementor/widgets/video.php:402
+msgid "Bar Width"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:171 elementor/widgets/icon-list.php:572
+#: elementor/widgets/icon-list.php:1302 elementor/widgets/icon-list.php:1391
+#: elementor/widgets/countdown.php:457 elementor/widgets/heading.php:174
+#: elementor/widgets/button.php:92
+msgid "Before"
+msgstr ""
+
+#: elementor/widgets/road-map.php:2729 elementor/widgets/countdown.php:469
+#: elementor/widgets/download-file.php:270
+msgid "Before Options"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:387
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: install-resource/class-tgm-plugin-activation.php:377
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: install-resource/class-tgm-plugin-activation.php:382
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: elementor/widgets/road-map.php:662
+#: elementor/widgets/road-map_advanced.php:189
+msgid "Benefits"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1011
+msgid "Between"
+msgstr ""
+
+#: inc/class-elementor.php:123 inc/class-elementor.php:1645
+msgid "Block"
+msgstr ""
+
+#: inc/class-customize.php:481 elementor/widgets/blog-slider.php:43
+#: template-parts/parts/breadcrumbs_title.php:13
+#: template-parts/parts/breadcrumbs.php:125
+msgid "Blog"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:20 elementor/widgets/blog-slider.php:344
+msgid "Blog Slider"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:73 elementor/widgets/sale-token.php:226
+#: elementor/widgets/sale-token.php:568 elementor/widgets/progress.php:236
+msgid "Bonus"
+msgstr ""
+
+#: elementor/widgets/video-popup.php:312 elementor/widgets/author-box.php:304
+msgid "Border"
+msgstr ""
+
+#: inc/class-elementor.php:891 elementor/widgets/card.php:298
+#: elementor/widgets/card.php:388 elementor/widgets/sale-token.php:398
+#: elementor/widgets/road-map.php:1181 elementor/widgets/road-map.php:3173
+#: elementor/widgets/road-map.php:3590 elementor/widgets/road-map.php:3635
+#: elementor/widgets/road-map.php:3680 elementor/widgets/road-map.php:3843
+#: elementor/widgets/road-map.php:3983 elementor/widgets/icon.php:276
+#: elementor/widgets/icon.php:403 elementor/widgets/icon.php:466
+#: elementor/widgets/details.php:338 elementor/widgets/video-popup.php:297
+#: elementor/widgets/chart.php:103 elementor/widgets/boxes-list.php:217
+#: elementor/widgets/road-map_advanced.php:269
+#: elementor/widgets/road-map_advanced.php:325
+#: elementor/widgets/download-file.php:808
+#: elementor/widgets/team-slider.php:482 elementor/widgets/team-slider.php:1006
+msgid "Border Color"
+msgstr ""
+
+#: inc/class-elementor.php:421 inc/class-elementor.php:919
+msgid "Border Color Active"
+msgstr ""
+
+#: inc/class-elementor.php:548
+msgid "Border Color Active Mobile"
+msgstr ""
+
+#: inc/class-elementor.php:436 elementor/widgets/team.php:532
+#: elementor/widgets/team.php:897 elementor/widgets/road-map.php:1524
+#: elementor/widgets/road-map.php:2044 elementor/widgets/team-slider-2.php:790
+#: elementor/widgets/chart.php:114 elementor/widgets/road-map_advanced.php:503
+#: elementor/widgets/road-map-slider.php:509
+#: elementor/widgets/road-map-slider.php:850
+#: elementor/widgets/team-slider.php:1170
+#: elementor/widgets/blog-slider.php:1139
+#: elementor/widgets/blog-slider.php:1367 elementor/widgets/button.php:405
+msgid "Border Color Hover"
+msgstr ""
+
+#: inc/class-elementor.php:409
+msgid "Border Desktop"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1795 elementor/widgets/road-map-2.php:735
+msgid "Border Left Option"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1832 elementor/widgets/road-map-2.php:772
+msgid "Border Left Radius"
+msgstr ""
+
+#: inc/class-elementor.php:525
+msgid "Border Mobile"
+msgstr ""
+
+#: inc/class-elementor.php:450 inc/class-elementor.php:1035
+#: inc/class-elementor.php:1243 inc/class-elementor.php:1380
+#: inc/class-elementor.php:1409 inc/class-elementor.php:1450
+#: inc/class-elementor.php:1560 inc/class-elementor.php:1616
+#: elementor/widgets/card.php:189 elementor/widgets/card.php:519
+#: elementor/widgets/team.php:418 elementor/widgets/team.php:468
+#: elementor/widgets/team.php:581 elementor/widgets/team.php:910
+#: elementor/widgets/sale-token.php:420 elementor/widgets/road-map.php:1536
+#: elementor/widgets/road-map.php:1887 elementor/widgets/road-map.php:2056
+#: elementor/widgets/road-map.php:2460 elementor/widgets/road-map.php:2684
+#: elementor/widgets/road-map.php:2757 elementor/widgets/road-map.php:3195
+#: elementor/widgets/road-map.php:3865 elementor/widgets/road-map.php:4027
+#: elementor/widgets/icon.php:298 elementor/widgets/icon.php:585
+#: elementor/widgets/card-image.php:220 elementor/widgets/card-image.php:336
+#: elementor/widgets/progress.php:448 elementor/widgets/progress.php:464
+#: elementor/widgets/progress.php:609 elementor/widgets/icon-list.php:548
+#: elementor/widgets/icon-list.php:1028 elementor/widgets/icon-list.php:1246
+#: elementor/widgets/details.php:393 elementor/widgets/details.php:579
+#: elementor/widgets/details.php:636 elementor/widgets/details.php:684
+#: elementor/widgets/details.php:827 elementor/widgets/details.php:906
+#: elementor/widgets/choice-language.php:231
+#: elementor/widgets/video-popup.php:321
+#: elementor/widgets/button-download.php:214
+#: elementor/widgets/button-download.php:235
+#: elementor/widgets/countdown.php:433 elementor/widgets/countdown.php:938
+#: elementor/widgets/countdown.php:1190 elementor/widgets/heading.php:495
+#: elementor/widgets/heading.php:691 elementor/widgets/team-slider-2.php:830
+#: elementor/widgets/icon-audio.php:136 elementor/widgets/icon-audio.php:194
+#: elementor/widgets/boxes-list.php:239 elementor/widgets/boxes-list.php:615
+#: elementor/widgets/road-map_advanced.php:526
+#: elementor/widgets/road-map-slider.php:324
+#: elementor/widgets/road-map-slider.php:364
+#: elementor/widgets/road-map-slider.php:520
+#: elementor/widgets/road-map-slider.php:861
+#: elementor/widgets/road-map-slider.php:978
+#: elementor/widgets/road-map-slider.php:1066
+#: elementor/widgets/text-box.php:171 elementor/widgets/download-file.php:237
+#: elementor/widgets/download-file.php:440
+#: elementor/widgets/download-file.php:625
+#: elementor/widgets/download-file.php:830 elementor/widgets/card-token.php:218
+#: elementor/widgets/card-token.php:291 elementor/widgets/road-map-2.php:787
+#: elementor/widgets/team-slider.php:504 elementor/widgets/team-slider.php:1028
+#: elementor/widgets/team-slider.php:1210 elementor/widgets/line.php:144
+#: elementor/widgets/blog-slider.php:393 elementor/widgets/blog-slider.php:980
+#: elementor/widgets/blog-slider.php:1150
+#: elementor/widgets/blog-slider.php:1378
+#: elementor/widgets/blog-slider.php:1482
+#: elementor/widgets/blog-slider.php:1570 elementor/widgets/button.php:215
+#: elementor/widgets/button.php:416
+msgid "Border Radius"
+msgstr ""
+
+#: inc/class-elementor.php:1047 inc/class-elementor.php:1273
+msgid "Border Radius Active"
+msgstr ""
+
+#: elementor/widgets/choice-language.php:246
+msgid "Border Radius Hover"
+msgstr ""
+
+#: inc/class-elementor.php:562
+msgid "Border Radius Mobile"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1743 elementor/widgets/road-map-2.php:683
+msgid "Border Right Option"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1780 elementor/widgets/road-map-2.php:720
+msgid "Border Right Radius"
+msgstr ""
+
+#: elementor/widgets/heading.php:178
+msgid "Both"
+msgstr ""
+
+#: elementor/widgets/card.php:741 elementor/widgets/road-map.php:2565
+#: elementor/widgets/road-map.php:2862 elementor/widgets/icon.php:1051
+#: elementor/widgets/icon-list.php:849 elementor/widgets/countdown.php:193
+#: elementor/widgets/countdown.php:681 elementor/widgets/heading.php:609
+#: elementor/widgets/download-file.php:543
+msgid "Bottom"
+msgstr ""
+
+#: elementor/widgets/icon.php:1198
+msgid "Bottom Border"
+msgstr ""
+
+#: inc/class-elementor.php:199 inc/class-elementor.php:225
+#: inc/class-elementor.php:319 inc/class-elementor.php:345
+#: inc/class-elementor.php:1341 elementor/widgets/team.php:432
+#: elementor/widgets/team.php:482 elementor/widgets/road-map.php:1508
+#: elementor/widgets/road-map.php:2721 elementor/widgets/road-map.php:3232
+#: elementor/widgets/road-map.php:3890 elementor/widgets/road-map.php:4010
+#: elementor/widgets/icon.php:335 elementor/widgets/icon.php:574
+#: elementor/widgets/icon-list.php:1259 elementor/widgets/details.php:649
+#: elementor/widgets/details.php:697 elementor/widgets/details.php:852
+#: elementor/widgets/boxes-list.php:276
+#: elementor/widgets/road-map_advanced.php:551
+#: elementor/widgets/road-map-slider.php:557
+#: elementor/widgets/download-file.php:262
+#: elementor/widgets/download-file.php:855
+#: elementor/widgets/team-slider.php:529 elementor/widgets/blog-slider.php:430
+#: elementor/widgets/blog-slider.php:1017 elementor/widgets/button.php:228
+msgid "Box Shadow"
+msgstr ""
+
+#: inc/class-hook.php:336
+msgid "Boxed"
+msgstr ""
+
+#: inc/class-customize.php:411
+msgid "Boxed Offset (px)"
+msgstr ""
+
+#: elementor/widgets/countdown.php:733 elementor/widgets/boxes-list.php:144
+msgid "Boxes"
+msgstr ""
+
+#: elementor/widgets/boxes-list.php:21
+msgid "Boxes List"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:222
+msgid "Breadcrumbs Color"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:241
+msgid "Breadcrumbs Color hover"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:270
+msgid "Breadcrumbs Padding"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:260
+msgid "Breadcrumbs Typography"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:129
+msgid "Brooklyn Simmons"
+msgstr ""
+
+#: elementor/widgets/chart.php:214
+msgid "Business Development"
+msgstr ""
+
+#: elementor/widgets/heading.php:177
+msgid "Buttom"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:98 elementor/widgets/blog-slider.php:891
+#: elementor/widgets/button.php:24 elementor/widgets/button.php:58
+#: elementor/widgets/button.php:134
+msgid "Button"
+msgstr ""
+
+#: elementor/widgets/button-download.php:20
+msgid "Button Download"
+msgstr ""
+
+#: elementor/widgets/download-file.php:730
+msgid "Button Icon"
+msgstr ""
+
+#: elementor/widgets/chart.php:125
+msgid "Canvas"
+msgstr ""
+
+#: elementor/widgets/chart.php:154
+msgid "Canvas Background"
+msgstr ""
+
+#: elementor/widgets/chart.php:139
+msgid "Canvas Size"
+msgstr ""
+
+#: elementor/widgets/simple-image-carousel.php:95
+#: elementor/widgets/simple-image-carousel.php:278
+#: elementor/widgets/simple-image-box.php:78
+#: elementor/widgets/simple-image-box.php:89
+msgid "Caption"
+msgstr ""
+
+#: elementor/widgets/card.php:20
+msgid "Card"
+msgstr ""
+
+#: elementor/widgets/card-image.php:21
+msgid "Card Image"
+msgstr ""
+
+#: elementor/widgets/card-token.php:20
+msgid "Card Token"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:61
+msgid "Categories not Found"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:67
+msgid "Category"
+msgstr ""
+
+#: inc/class-elementor.php:152 inc/class-elementor.php:1091
+#: inc/class-elementor.php:1476 elementor/widgets/card.php:124
+#: elementor/widgets/sale-token.php:100 elementor/widgets/sale-token.php:130
+#: elementor/widgets/road-map.php:1003 elementor/widgets/road-map.php:1615
+#: elementor/widgets/road-map.php:2077 elementor/widgets/road-map.php:3116
+#: elementor/widgets/progress.php:404 elementor/widgets/icon-list.php:512
+#: elementor/widgets/details.php:90 elementor/widgets/details.php:120
+#: elementor/widgets/details.php:755 elementor/widgets/video-popup.php:192
+#: elementor/widgets/button-download.php:75 elementor/widgets/countdown.php:905
+#: elementor/widgets/countdown.php:1257 elementor/widgets/heading.php:137
+#: elementor/widgets/chart.php:261 elementor/widgets/simple-image-box.php:113
+#: elementor/widgets/boxes-list.php:160 elementor/widgets/header-banner.php:294
+#: elementor/widgets/logo.php:85 elementor/widgets/text-box.php:73
+#: elementor/widgets/menu-nav.php:256 elementor/widgets/team-slider.php:425
+#: elementor/widgets/line.php:87 elementor/widgets/button.php:113
+msgid "Center"
+msgstr ""
+
+#: elementor/widgets/team.php:94
+msgid "CEO & CFO"
+msgstr ""
+
+#: elementor/widgets/team.php:85
+msgid "Charlee Mangar"
+msgstr ""
+
+#: elementor/widgets/chart.php:21
+msgid "Chart"
+msgstr ""
+
+#: elementor/widgets/chart.php:91
+msgid "Chart Border Width"
+msgstr ""
+
+#: elementor/widgets/chart.php:66
+msgid "Chart ID"
+msgstr ""
+
+#: elementor/widgets/chart.php:76
+msgid "Chart Radius"
+msgstr ""
+
+#: elementor/widgets/chart.php:46 elementor/widgets/chart.php:245
+msgid "Charts"
+msgstr ""
+
+#: elementor/widgets/choice-language.php:21
+msgid "Choice Language"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:69 elementor/widgets/team-slider.php:53
+msgid "Choose Avatar"
+msgstr ""
+
+#: elementor/widgets/video-popup.php:76
+#: elementor/widgets/simple-image-carousel.php:68
+#: elementor/widgets/simple-image-box.php:51
+#: elementor/widgets/image-gallery.php:52
+#: elementor/widgets/download-file.php:60
+msgid "Choose Image"
+msgstr ""
+
+#: elementor/widgets/video.php:127
+msgid "Choose Image Overlay"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:176
+msgid "Choose Title Format"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:314
+msgid "Class"
+msgstr ""
+
+#: elementor/widgets/team.php:120 elementor/widgets/road-map.php:687
+#: elementor/widgets/icon-list.php:67 elementor/widgets/icon-list.php:136
+#: elementor/widgets/icon-list.php:228 elementor/widgets/ico-crypto.php:55
+#: elementor/widgets/author-box.php:97
+msgid "Class Icon"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:135
+msgid "Co-founder"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:164 elementor/widgets/team-slider.php:176
+#: elementor/widgets/team-slider.php:188 elementor/widgets/team-slider.php:200
+#: elementor/widgets/team-slider.php:212 elementor/widgets/team-slider.php:224
+#: elementor/widgets/team-slider.php:236 elementor/widgets/team-slider.php:248
+msgid "Co-founder & COO"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:193
+msgid ""
+"Collected a bunch of ideas for the CMC’s traits. The illustrator starts "
+"creating the characters. "
+msgstr ""
+
+#: inc/class-customize.php:248 inc/class-elementor.php:657
+#: inc/class-elementor.php:833 elementor/widgets/card.php:231
+#: elementor/widgets/card.php:321 elementor/widgets/card.php:618
+#: elementor/widgets/card.php:659 elementor/widgets/card.php:879
+#: elementor/widgets/team.php:208 elementor/widgets/team.php:240
+#: elementor/widgets/team.php:636 elementor/widgets/team.php:659
+#: elementor/widgets/team.php:719 elementor/widgets/team.php:742
+#: elementor/widgets/team.php:805 elementor/widgets/team.php:840
+#: elementor/widgets/sale-token.php:173 elementor/widgets/sale-token.php:211
+#: elementor/widgets/sale-token.php:245 elementor/widgets/sale-token.php:289
+#: elementor/widgets/sale-token.php:323 elementor/widgets/sale-token.php:486
+#: elementor/widgets/sale-token.php:517 elementor/widgets/sale-token.php:596
+#: elementor/widgets/sale-token.php:616 elementor/widgets/sale-token.php:684
+#: elementor/widgets/sale-token.php:704 elementor/widgets/road-map.php:1153
+#: elementor/widgets/road-map.php:1331 elementor/widgets/road-map.php:1449
+#: elementor/widgets/road-map.php:1481 elementor/widgets/road-map.php:1635
+#: elementor/widgets/road-map.php:2127 elementor/widgets/road-map.php:2148
+#: elementor/widgets/road-map.php:2208 elementor/widgets/road-map.php:2229
+#: elementor/widgets/road-map.php:2289 elementor/widgets/road-map.php:2310
+#: elementor/widgets/road-map.php:2620 elementor/widgets/road-map.php:2651
+#: elementor/widgets/road-map.php:2929 elementor/widgets/road-map.php:2965
+#: elementor/widgets/road-map.php:3039 elementor/widgets/road-map.php:3059
+#: elementor/widgets/road-map.php:3272 elementor/widgets/road-map.php:3292
+#: elementor/widgets/road-map.php:3350 elementor/widgets/road-map.php:3370
+#: elementor/widgets/road-map.php:3428 elementor/widgets/road-map.php:3448
+#: elementor/widgets/road-map.php:3506 elementor/widgets/road-map.php:3527
+#: elementor/widgets/road-map.php:3566 elementor/widgets/road-map.php:3611
+#: elementor/widgets/road-map.php:3656 elementor/widgets/road-map.php:3719
+#: elementor/widgets/road-map.php:3742 elementor/widgets/road-map.php:3790
+#: elementor/widgets/road-map.php:3821 elementor/widgets/road-map.php:3930
+#: elementor/widgets/road-map.php:3961 elementor/widgets/icon.php:363
+#: elementor/widgets/icon.php:426 elementor/widgets/icon.php:700
+#: elementor/widgets/icon.php:847 elementor/widgets/icon.php:868
+#: elementor/widgets/card-image.php:380 elementor/widgets/card-image.php:400
+#: elementor/widgets/card-image.php:454 elementor/widgets/card-image.php:474
+#: elementor/widgets/progress.php:650 elementor/widgets/progress.php:705
+#: elementor/widgets/progress.php:816 elementor/widgets/progress.php:883
+#: elementor/widgets/progress.php:994 elementor/widgets/icon-list.php:381
+#: elementor/widgets/icon-list.php:412 elementor/widgets/icon-list.php:455
+#: elementor/widgets/icon-list.php:956 elementor/widgets/icon-list.php:987
+#: elementor/widgets/icon-list.php:1164 elementor/widgets/icon-list.php:1195
+#: elementor/widgets/icon-list.php:1322 elementor/widgets/icon-list.php:1342
+#: elementor/widgets/icon-list.php:1411 elementor/widgets/icon-list.php:1431
+#: elementor/widgets/details.php:946 elementor/widgets/details.php:968
+#: elementor/widgets/details.php:1026 elementor/widgets/details.php:1048
+#: elementor/widgets/text-background.php:68
+#: elementor/widgets/choice-language.php:150
+#: elementor/widgets/choice-language.php:183
+#: elementor/widgets/choice-language.php:297
+#: elementor/widgets/choice-language.php:318
+#: elementor/widgets/choice-language.php:388
+#: elementor/widgets/choice-language.php:421
+#: elementor/widgets/video-popup.php:364 elementor/widgets/video-popup.php:384
+#: elementor/widgets/button-download.php:284
+#: elementor/widgets/button-download.php:304
+#: elementor/widgets/button-download.php:371
+#: elementor/widgets/button-download.php:391
+#: elementor/widgets/button-download.php:469
+#: elementor/widgets/button-download.php:502
+#: elementor/widgets/countdown.php:760 elementor/widgets/countdown.php:802
+#: elementor/widgets/countdown.php:998 elementor/widgets/countdown.php:1057
+#: elementor/widgets/countdown.php:1111 elementor/widgets/countdown.php:1238
+#: elementor/widgets/heading.php:211 elementor/widgets/heading.php:232
+#: elementor/widgets/heading.php:443 elementor/widgets/heading.php:468
+#: elementor/widgets/heading.php:719 elementor/widgets/menu-footer.php:100
+#: elementor/widgets/menu-footer.php:120 elementor/widgets/menu-footer.php:198
+#: elementor/widgets/menu-footer.php:218
+#: elementor/widgets/team-slider-2.php:489
+#: elementor/widgets/team-slider-2.php:510
+#: elementor/widgets/team-slider-2.php:581
+#: elementor/widgets/team-slider-2.php:602
+#: elementor/widgets/team-slider-2.php:719
+#: elementor/widgets/team-slider-2.php:768 elementor/widgets/chart.php:186
+#: elementor/widgets/ico-crypto.php:131 elementor/widgets/ico-crypto.php:242
+#: elementor/widgets/ico-crypto.php:295
+#: elementor/widgets/simple-image-carousel.php:294
+#: elementor/widgets/simple-image-box.php:135
+#: elementor/widgets/boxes-list.php:313 elementor/widgets/boxes-list.php:344
+#: elementor/widgets/boxes-list.php:422 elementor/widgets/boxes-list.php:442
+#: elementor/widgets/boxes-list.php:509 elementor/widgets/boxes-list.php:529
+#: elementor/widgets/road-map_advanced.php:228
+#: elementor/widgets/road-map_advanced.php:357
+#: elementor/widgets/road-map_advanced.php:588
+#: elementor/widgets/road-map_advanced.php:609
+#: elementor/widgets/road-map_advanced.php:652
+#: elementor/widgets/road-map_advanced.php:673
+#: elementor/widgets/road-map-slider.php:594
+#: elementor/widgets/road-map-slider.php:614
+#: elementor/widgets/road-map-slider.php:681
+#: elementor/widgets/road-map-slider.php:701
+#: elementor/widgets/road-map-slider.php:786
+#: elementor/widgets/road-map-slider.php:817 elementor/widgets/text-box.php:207
+#: elementor/widgets/text-box.php:250 elementor/widgets/video.php:262
+#: elementor/widgets/video.php:302 elementor/widgets/download-file.php:660
+#: elementor/widgets/download-file.php:703
+#: elementor/widgets/download-file.php:766
+#: elementor/widgets/download-file.php:797
+#: elementor/widgets/download-file.php:884 elementor/widgets/card-token.php:334
+#: elementor/widgets/card-token.php:354 elementor/widgets/card-token.php:408
+#: elementor/widgets/card-token.php:428 elementor/widgets/road-map-2.php:249
+#: elementor/widgets/road-map-2.php:329 elementor/widgets/road-map-2.php:404
+#: elementor/widgets/road-map-2.php:564 elementor/widgets/team-slider.php:698
+#: elementor/widgets/team-slider.php:718 elementor/widgets/team-slider.php:773
+#: elementor/widgets/team-slider.php:793 elementor/widgets/team-slider.php:860
+#: elementor/widgets/team-slider.php:880 elementor/widgets/team-slider.php:953
+#: elementor/widgets/team-slider.php:984 elementor/widgets/team-slider.php:1099
+#: elementor/widgets/team-slider.php:1148 elementor/widgets/blog-slider.php:628
+#: elementor/widgets/blog-slider.php:648 elementor/widgets/blog-slider.php:735
+#: elementor/widgets/blog-slider.php:777 elementor/widgets/blog-slider.php:841
+#: elementor/widgets/blog-slider.php:861 elementor/widgets/blog-slider.php:916
+#: elementor/widgets/blog-slider.php:947 elementor/widgets/blog-slider.php:1075
+#: elementor/widgets/blog-slider.php:1106
+#: elementor/widgets/blog-slider.php:1267
+#: elementor/widgets/blog-slider.php:1316 elementor/widgets/author-box.php:181
+#: elementor/widgets/author-box.php:224 elementor/widgets/author-box.php:256
+#: elementor/widgets/author-box.php:329 elementor/widgets/author-box.php:381
+#: elementor/widgets/author-box.php:401 elementor/widgets/button.php:256
+#: elementor/widgets/button.php:276 elementor/widgets/button.php:355
+#: elementor/widgets/button.php:375
+msgid "Color"
+msgstr ""
+
+#: inc/class-elementor.php:278 inc/class-elementor.php:671
+#: inc/class-elementor.php:1673 elementor/widgets/sale-token.php:333
+#: elementor/widgets/icon.php:800 elementor/widgets/video.php:273
+#: elementor/widgets/author-box.php:340
+msgid "Color Hover"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1818 elementor/widgets/road-map-2.php:758
+msgid "Color Left Not Done"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1166 elementor/widgets/road-map.php:1648
+#: elementor/widgets/road-map-2.php:260 elementor/widgets/road-map-2.php:343
+#: elementor/widgets/road-map-2.php:578
+msgid "Color Not Done"
+msgstr ""
+
+#: elementor/widgets/team.php:321
+msgid "Color rectangle"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1766 elementor/widgets/road-map-2.php:706
+msgid "Color Right Not Done"
+msgstr ""
+
+#: elementor/widgets/team.php:310
+msgid "Color sub-title"
+msgstr ""
+
+#: elementor/widgets/team.php:363
+msgid "Color subtitle"
+msgstr ""
+
+#: elementor/widgets/team.php:299
+msgid "Color Title"
+msgstr ""
+
+#: elementor/widgets/team.php:352
+msgid "Color title"
+msgstr ""
+
+#: inc/class-elementor.php:250
+msgid "Color Title Desktop"
+msgstr ""
+
+#: inc/class-elementor.php:264
+msgid "Color Title Desktop Active"
+msgstr ""
+
+#: inc/class-elementor.php:370
+msgid "Color Title Mobile"
+msgstr ""
+
+#: inc/class-elementor.php:384
+msgid "Color Title Mobile Active"
+msgstr ""
+
+#: elementor/widgets/card-image.php:118 elementor/widgets/icon-list.php:116
+#: elementor/widgets/icon-list.php:186 elementor/widgets/details.php:207
+#: elementor/widgets/card-token.php:116
+msgid "Column"
+msgstr ""
+
+#: elementor/widgets/details.php:210
+msgid "Column 1"
+msgstr ""
+
+#: elementor/widgets/details.php:211
+msgid "Column 2"
+msgstr ""
+
+#: elementor/widgets/details.php:212
+msgid "Column 3"
+msgstr ""
+
+#: elementor/widgets/details.php:213
+msgid "Column 4"
+msgstr ""
+
+#: elementor/widgets/details.php:214
+msgid "Column 5"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:330 elementor/widgets/icon-list.php:1114
+#: elementor/widgets/details.php:783
+msgid "Column Gap"
+msgstr ""
+
+#: elementor/widgets/image-gallery.php:107
+msgid "Columns"
+msgstr ""
+
+#: elementor/widgets/card-image.php:107
+msgid "Combining and splitting value"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:789
+msgid "Comment Color Hover"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:1689 template-parts/parts/meta.php:22
+msgid "Comment off"
+msgstr ""
+
+#: template-parts/parts/meta.php:20
+msgid "Comments"
+msgstr ""
+
+#: comments.php:55
+msgid "Comments are closed."
+msgstr ""
+
+#. 1: number of comments
+#: comments.php:16
+#, php-format
+msgctxt "comments title"
+msgid "%1$s Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:12
+msgctxt "comments title"
+msgid "One Comment"
+msgstr ""
+
+#: elementor/widgets/road-map.php:214 elementor/widgets/road-map.php:326
+#: elementor/widgets/road-map_advanced.php:73
+#: elementor/widgets/road-map_advanced.php:147
+msgid "Concept"
+msgstr ""
+
+#: elementor/widgets/road-map.php:224 elementor/widgets/road-map.php:327
+#: elementor/widgets/road-map.php:333 elementor/widgets/road-map.php:339
+#: elementor/widgets/road-map.php:392 elementor/widgets/road-map.php:495
+#: elementor/widgets/road-map.php:501 elementor/widgets/road-map.php:554
+#: elementor/widgets/road-map.php:657 elementor/widgets/road-map.php:663
+#: elementor/widgets/road-map.php:669 elementor/widgets/road-map.php:1105
+#: elementor/widgets/road-map.php:1110 elementor/widgets/road-map.php:1115
+#: elementor/widgets/road-map.php:1120 elementor/widgets/road-map.php:1125
+msgid "Concept Generation,Team Assemble"
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:82
+#: elementor/widgets/road-map_advanced.php:149
+#: elementor/widgets/road-map_advanced.php:156
+#: elementor/widgets/road-map_advanced.php:163
+#: elementor/widgets/road-map_advanced.php:170
+#: elementor/widgets/road-map_advanced.php:177
+#: elementor/widgets/road-map_advanced.php:184
+#: elementor/widgets/road-map_advanced.php:191
+#: elementor/widgets/road-map_advanced.php:198
+msgid "Concept Generation;Team Assemble"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:187
+msgid ""
+"Concepting idea, gathering people who deeply know about NFT and made a rock-"
+"solid team"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:123
+msgid ""
+"Concepting idea, gathering people who deeply know about NFT and made a rock-"
+"solid team."
+msgstr ""
+
+#: install-resource/active-plugins.php:18
+msgid "Contact Form 7"
+msgstr ""
+
+#: inc/class-customize.php:340
+msgid "Container (px)"
+msgstr ""
+
+#: inc/class-elementor.php:607 elementor/widgets/card.php:41
+#: elementor/widgets/team.php:45 elementor/widgets/team.php:379
+#: elementor/widgets/sale-token.php:347 elementor/widgets/road-map.php:82
+#: elementor/widgets/road-map.php:221 elementor/widgets/road-map.php:389
+#: elementor/widgets/road-map.php:551 elementor/widgets/road-map.php:1040
+#: elementor/widgets/road-map.php:1596 elementor/widgets/road-map.php:3097
+#: elementor/widgets/icon.php:226 elementor/widgets/card-image.php:45
+#: elementor/widgets/card-image.php:134 elementor/widgets/icon-list.php:43
+#: elementor/widgets/icon-list.php:493 elementor/widgets/details.php:229
+#: elementor/widgets/details.php:598 elementor/widgets/details.php:736
+#: elementor/widgets/text-background.php:43
+#: elementor/widgets/choice-language.php:43
+#: elementor/widgets/video-popup.php:44
+#: elementor/widgets/button-download.php:41
+#: elementor/widgets/button-download.php:147
+#: elementor/widgets/countdown.php:406 elementor/widgets/icon-audio.php:45
+#: elementor/widgets/ico-crypto.php:45
+#: elementor/widgets/simple-image-carousel.php:45
+#: elementor/widgets/simple-image-box.php:43
+#: elementor/widgets/boxes-list.php:42
+#: elementor/widgets/road-map_advanced.php:447
+#: elementor/widgets/header-banner.php:92
+#: elementor/widgets/image-gallery.php:43
+#: elementor/widgets/road-map-slider.php:450 elementor/widgets/video.php:46
+#: elementor/widgets/download-file.php:40 elementor/widgets/card-token.php:42
+#: elementor/widgets/road-map-2.php:121 elementor/widgets/road-map-2.php:556
+#: elementor/widgets/blog-slider.php:579 elementor/widgets/author-box.php:44
+#: elementor/widgets/button.php:48
+msgid "Content"
+msgstr ""
+
+#: elementor/widgets/road-map.php:3762
+msgid "Content Desktop"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:161
+msgid "Content Limit"
+msgstr ""
+
+#: elementor/widgets/road-map.php:3902
+msgid "Content Mobile"
+msgstr ""
+
+#: inc/class-elementor.php:1261 inc/class-elementor.php:1422
+msgid "Content Options"
+msgstr ""
+
+#: elementor/widgets/chart.php:199
+msgid "Contingency"
+msgstr ""
+
+#: elementor/widgets/video.php:393
+msgid "Control"
+msgstr ""
+
+#: inc/class-elementor.php:1717
+msgid "Core Color"
+msgstr ""
+
+#: inc/class-elementor.php:1728
+msgid "Core Color Hover"
+msgstr ""
+
+#: elementor/widgets/countdown.php:21 elementor/widgets/countdown.php:44
+msgid "Countdown"
+msgstr ""
+
+#: elementor/widgets/countdown.php:354
+msgid "Countdown timeout"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:92
+msgid "Crowd Wisdom"
+msgstr ""
+
+#: elementor/widgets/progress.php:310
+msgid "Crowdsale"
+msgstr ""
+
+#: inc/class-elementor.php:39
+msgid "Cryptlight"
+msgstr ""
+
+#. Name of the theme
+msgid "cryptlight"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Cryptlight is a modernized take on an ever-popular WordPress. It has custom "
+"color options with beautiful default color schemes, a harmonious fluid grid "
+"using a mobile-first approach, and impeccable polish in every detail. "
+"Cryptlight will make your WordPress look beautiful everywhere. Created by <a "
+"href=\"https://themeforest.net/user/ovatheme\">Ovatheme</a>"
+msgstr ""
+
+#: elementor/widgets/choice-language.php:52
+#: elementor/widgets/choice-language.php:121
+msgid "Current Language"
+msgstr ""
+
+#: inc/class-customize.php:202 inc/class-customize.php:214
+#: inc/class-customize.php:231
+msgid "Custom Font"
+msgstr ""
+
+#: elementor/widgets/countdown.php:203
+msgid "Custom Label"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:450
+msgid "Custom Size"
+msgstr ""
+
+#: elementor/widgets/logo.php:52 elementor/widgets/video.php:70
+msgid "Custom URL"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:187 elementor/widgets/team-slider.php:235
+msgid "Darrell Steward"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:63 elementor/widgets/sale-token.php:154
+#: elementor/widgets/sale-token.php:458 elementor/widgets/road-map.php:72
+#: elementor/widgets/road-map.php:202 elementor/widgets/road-map.php:370
+#: elementor/widgets/road-map.php:532 elementor/widgets/road-map.php:1030
+#: elementor/widgets/road-map.php:1142 elementor/widgets/road-map.php:2600
+#: elementor/widgets/road-map.php:3400 elementor/widgets/road-map.php:3478
+#: elementor/widgets/boxes-list.php:288
+#: elementor/widgets/road-map_advanced.php:52
+#: elementor/widgets/road-map_advanced.php:212
+#: elementor/widgets/road-map-slider.php:54
+#: elementor/widgets/road-map-slider.php:569
+#: elementor/widgets/road-map-2.php:111 elementor/widgets/road-map-2.php:321
+#: elementor/widgets/blog-slider.php:91
+msgid "Date"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:69
+msgid "Date Format"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:800
+msgid "Date Margin"
+msgstr ""
+
+#: elementor/widgets/road-map.php:75 elementor/widgets/road-map.php:205
+#: elementor/widgets/road-map.php:373 elementor/widgets/road-map.php:535
+#: elementor/widgets/road-map.php:807 elementor/widgets/road-map.php:817
+#: elementor/widgets/road-map.php:904 elementor/widgets/road-map.php:914
+#: elementor/widgets/road-map.php:1033 elementor/widgets/countdown.php:67
+#: elementor/widgets/boxes-list.php:54 elementor/widgets/boxes-list.php:64
+#: elementor/widgets/road-map_advanced.php:55
+#: elementor/widgets/road-map-slider.php:57
+#: elementor/widgets/road-map-2.php:114
+#, php-format
+msgid "Date set according to your timezone: %s."
+msgstr ""
+
+#: elementor/widgets/countdown.php:214 elementor/widgets/countdown.php:216
+#: elementor/widgets/countdown.php:217
+msgid "Day"
+msgstr ""
+
+#: elementor/widgets/countdown.php:117 elementor/widgets/countdown.php:229
+#: elementor/widgets/countdown.php:231 elementor/widgets/countdown.php:232
+msgid "Days"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:87
+msgid "Decentralized Platform"
+msgstr ""
+
+#: inc/class-hook.php:159 inc/class-hook.php:190 inc/class-customize.php:506
+#: elementor/widgets/menu-nav.php:231
+msgid "Default"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:73
+msgid "desc"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:105
+msgid "Descending"
+msgstr ""
+
+#: elementor/widgets/card.php:106 elementor/widgets/card.php:827
+#: elementor/widgets/road-map.php:714 elementor/widgets/road-map.php:2261
+#: elementor/widgets/card-image.php:77 elementor/widgets/card-image.php:437
+#: elementor/widgets/icon-list.php:246 elementor/widgets/icon-list.php:1372
+#: elementor/widgets/details.php:72 elementor/widgets/details.php:152
+#: elementor/widgets/details.php:1001 elementor/widgets/heading.php:85
+#: elementor/widgets/heading.php:711 elementor/widgets/ico-crypto.php:279
+#: elementor/widgets/boxes-list.php:80 elementor/widgets/boxes-list.php:484
+#: elementor/widgets/road-map-slider.php:64
+#: elementor/widgets/road-map-slider.php:656 elementor/widgets/text-box.php:56
+#: elementor/widgets/text-box.php:242 elementor/widgets/download-file.php:81
+#: elementor/widgets/download-file.php:687 elementor/widgets/card-token.php:75
+#: elementor/widgets/card-token.php:391 elementor/widgets/team-slider.php:823
+#: elementor/widgets/blog-slider.php:816 elementor/widgets/author-box.php:53
+#: elementor/widgets/author-box.php:165
+msgid "Description"
+msgstr ""
+
+#: template-parts/footer-default.php:4
+msgid "Design and Develop by Ovatheme"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:115
+msgid "Designer"
+msgstr ""
+
+#: inc/class-elementor.php:172
+msgid "Desktop"
+msgstr ""
+
+#: elementor/widgets/logo.php:106
+msgid "Desktop Logo"
+msgstr ""
+
+#: elementor/widgets/logo.php:150
+msgid "Desktop Logo Height"
+msgstr ""
+
+#: elementor/widgets/logo.php:130
+msgid "Desktop Logo Width"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:43 elementor/widgets/details.php:20
+#: elementor/widgets/details.php:41
+msgid "Details"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:125
+msgid "Developer"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:124
+msgid "Dianne Russell"
+msgstr ""
+
+#: elementor/widgets/road-map.php:835 elementor/widgets/road-map.php:850
+#: elementor/widgets/road-map.php:856 elementor/widgets/road-map.php:862
+#: elementor/widgets/road-map.php:868 elementor/widgets/road-map.php:874
+#: elementor/widgets/road-map.php:932 elementor/widgets/road-map.php:947
+#: elementor/widgets/road-map.php:953 elementor/widgets/road-map.php:959
+#: elementor/widgets/road-map.php:965 elementor/widgets/road-map.php:971
+msgid "Discount"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/class-elementor.php:102 inc/class-elementor.php:766
+#: inc/class-elementor.php:1087 inc/class-elementor.php:1472
+#: inc/class-elementor.php:1641
+msgid "Display"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:109
+msgid "Display Background by Feature Image in Post/Page"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:100
+msgid "Display Boxed Content"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:104
+msgid "Display in Type 3"
+msgstr ""
+
+#: inc/class-elementor.php:119
+msgid "Display Wrapper"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:185
+msgid "DIV"
+msgstr ""
+
+#: elementor/widgets/video.php:143
+msgid "Dolor tempor mauris."
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:318
+#: elementor/widgets/road-map_advanced.php:416
+#: elementor/widgets/road-map-slider.php:75
+#: elementor/widgets/road-map-slider.php:298
+#: elementor/widgets/road-map-slider.php:393
+msgid "Done"
+msgstr ""
+
+#: elementor/widgets/road-map.php:3546 elementor/widgets/boxes-list.php:571
+#: elementor/widgets/text-box.php:93
+msgid "Dot"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:932
+#: elementor/widgets/blog-slider.php:1418
+msgid "Dots"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:497
+msgid "Dotted Line"
+msgstr ""
+
+#: elementor/widgets/chart.php:56
+msgid "Doughnut"
+msgstr ""
+
+#: elementor/widgets/button-download.php:51
+msgid "Dowload"
+msgstr ""
+
+#: elementor/widgets/download-file.php:19
+msgid "Download File"
+msgstr ""
+
+#: elementor/widgets/choice-language.php:83
+#: elementor/widgets/choice-language.php:359
+msgid "Dropdown Language"
+msgstr ""
+
+#: elementor/widgets/countdown.php:54 elementor/widgets/countdown.php:64
+msgid "Due Date"
+msgstr ""
+
+#: template-parts/parts/comment.php:50
+msgid "Edit"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:93
+msgid "eicon-globe"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:98
+msgid "eicon-star"
+msgstr ""
+
+#: install-resource/active-plugins.php:13
+msgid "Elementor"
+msgstr ""
+
+#: elementor/widgets/icon.php:113
+msgid "Email"
+msgstr ""
+
+#: elementor/widgets/choice-language.php:75
+msgid "EN"
+msgstr ""
+
+#: elementor/widgets/button-download.php:98
+#: elementor/widgets/button-download.php:125
+msgid "English"
+msgstr ""
+
+#: elementor/widgets/progress.php:67 elementor/widgets/progress.php:82
+#: elementor/widgets/progress.php:97 elementor/widgets/progress.php:111
+#: elementor/widgets/progress.php:126
+msgid "Enter your title"
+msgstr ""
+
+#: elementor/widgets/video-popup.php:67 elementor/widgets/icon-audio.php:55
+#: elementor/widgets/video.php:81 elementor/widgets/video.php:95
+msgid "Enter your URL"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:175 elementor/widgets/team-slider.php:223
+#: elementor/widgets/author-box.php:78
+msgid "Esther Howard"
+msgstr ""
+
+#: elementor/widgets/countdown.php:55
+msgid "Evergreen Timer"
+msgstr ""
+
+#: inc/class-customize.php:144
+msgid "Example: 0px, 0.5em"
+msgstr ""
+
+#: inc/class-customize.php:105
+msgid "Example: 16px, 1.2em"
+msgstr ""
+
+#: inc/class-customize.php:124
+msgid "Example: 23px, 1.6em"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:831
+msgid "Excerpt"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2380
+msgid "External Source"
+msgstr ""
+
+#: elementor/widgets/team.php:170 elementor/widgets/team-slider.php:137
+#: elementor/widgets/team-slider.php:170 elementor/widgets/team-slider.php:182
+#: elementor/widgets/team-slider.php:194 elementor/widgets/team-slider.php:206
+#: elementor/widgets/team-slider.php:218 elementor/widgets/team-slider.php:230
+#: elementor/widgets/team-slider.php:242 elementor/widgets/team-slider.php:254
+#: elementor/widgets/author-box.php:143
+msgid "fab fa-linkedin-in"
+msgstr ""
+
+#: elementor/widgets/team.php:164 elementor/widgets/author-box.php:147
+msgid "Facebook"
+msgstr ""
+
+#: elementor/widgets/road-map.php:689 elementor/widgets/icon-list.php:69
+#: elementor/widgets/icon-list.php:91 elementor/widgets/icon-list.php:95
+#: elementor/widgets/icon-list.php:99 elementor/widgets/icon-list.php:103
+#: elementor/widgets/icon-list.php:138 elementor/widgets/icon-list.php:230
+#: elementor/widgets/ico-crypto.php:57
+#: elementor/widgets/road-map_advanced.php:64
+#: elementor/widgets/road-map_advanced.php:146
+#: elementor/widgets/road-map_advanced.php:153
+#: elementor/widgets/road-map_advanced.php:160
+#: elementor/widgets/road-map_advanced.php:167
+#: elementor/widgets/road-map_advanced.php:174
+#: elementor/widgets/road-map_advanced.php:181
+#: elementor/widgets/road-map_advanced.php:188
+#: elementor/widgets/road-map_advanced.php:195
+msgid "fas fa-check"
+msgstr ""
+
+#: elementor/widgets/road-map.php:116 elementor/widgets/road-map.php:256
+#: elementor/widgets/road-map.php:295 elementor/widgets/road-map.php:424
+#: elementor/widgets/road-map.php:463 elementor/widgets/road-map.php:586
+#: elementor/widgets/road-map.php:625 elementor/widgets/road-map.php:737
+#: elementor/widgets/road-map.php:1074
+#: elementor/widgets/road-map_advanced.php:115
+#: elementor/widgets/road-map-2.php:155
+msgid "Fast"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:56
+msgid "File Audio Upload URL (.mp3, .wav, .ogg)"
+msgstr ""
+
+#: inc/class-elementor.php:465
+msgid "First Border Radius"
+msgstr ""
+
+#: inc/class-elementor.php:127 inc/class-elementor.php:1649
+msgid "Flex"
+msgstr ""
+
+#: inc/class-elementor.php:80
+msgid "Flip"
+msgstr ""
+
+#: inc/class-customize.php:104
+msgid "Font Size"
+msgstr ""
+
+#: inc/class-customize.php:452 inc/class-customize.php:555
+#: inc/class-customize.php:614
+msgid "Footer"
+msgstr ""
+
+#: inc/class-customize.php:466
+msgid "Footer Default"
+msgstr ""
+
+#: elementor/widgets/countdown.php:77
+msgid "Format"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:419
+msgid "Frame Border Color"
+msgstr ""
+
+#: elementor/widgets/button-download.php:129
+msgid "French"
+msgstr ""
+
+#: elementor/widgets/road-map.php:804 elementor/widgets/road-map.php:901
+#: elementor/widgets/boxes-list.php:51
+msgid "From"
+msgstr ""
+
+#: elementor/widgets/image-gallery.php:120
+msgid "Gallery"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:130
+msgid "Game developer"
+msgstr ""
+
+#: elementor/widgets/button-download.php:133
+msgid "German"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:40 elementor/widgets/menu-nav.php:36
+msgid "Global"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:179
+msgid "H1"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:180
+msgid "H2"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:181
+msgid "H3"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:182
+msgid "H4"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:183
+msgid "H5"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:184
+msgid "H6"
+msgstr ""
+
+#: elementor/widgets/simple-image-carousel.php:97
+#: elementor/widgets/simple-image-carousel.php:120
+#: elementor/widgets/simple-image-carousel.php:123
+#: elementor/widgets/simple-image-carousel.php:126
+#: elementor/widgets/simple-image-carousel.php:129
+#: elementor/widgets/simple-image-carousel.php:132
+msgid "Habitant turpis."
+msgstr ""
+
+#: elementor/widgets/progress.php:313
+msgid "Hard cap"
+msgstr ""
+
+#: inc/class-customize.php:424 inc/class-customize.php:538
+#: inc/class-customize.php:597
+msgid "Header"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:42
+msgid "Header Banner"
+msgstr ""
+
+#: inc/class-customize.php:438
+msgid "Header Default"
+msgstr ""
+
+#: inc/class-elementor.php:31
+msgid "Header Footer"
+msgstr ""
+
+#: elementor/widgets/heading.php:22 elementor/widgets/heading.php:44
+msgid "Heading"
+msgstr ""
+
+#: elementor/widgets/card.php:707 elementor/widgets/road-map.php:2503
+#: elementor/widgets/road-map.php:2800 elementor/widgets/icon.php:517
+#: elementor/widgets/icon.php:955 elementor/widgets/icon.php:1168
+#: elementor/widgets/icon.php:1251 elementor/widgets/progress.php:351
+#: elementor/widgets/icon-list.php:633 elementor/widgets/icon-list.php:814
+#: elementor/widgets/details.php:466 elementor/widgets/video-popup.php:464
+#: elementor/widgets/countdown.php:515 elementor/widgets/countdown.php:646
+#: elementor/widgets/countdown.php:849 elementor/widgets/heading.php:663
+#: elementor/widgets/team-slider-2.php:383 elementor/widgets/ico-crypto.php:193
+#: elementor/widgets/road-map-slider.php:1048 elementor/widgets/video.php:374
+#: elementor/widgets/download-file.php:202
+#: elementor/widgets/download-file.php:324
+#: elementor/widgets/download-file.php:509
+#: elementor/widgets/team-slider.php:621 elementor/widgets/blog-slider.php:537
+#: elementor/widgets/blog-slider.php:1464
+#: elementor/widgets/blog-slider.php:1552
+msgid "Height"
+msgstr ""
+
+#: inc/class-elementor.php:81
+msgid "Helix"
+msgstr ""
+
+#: elementor/widgets/road-map.php:188 elementor/widgets/road-map.php:356
+#: elementor/widgets/road-map.php:518 elementor/widgets/road-map.php:2911
+#: elementor/widgets/icon-list.php:174 elementor/widgets/icon-list.php:1305
+#: elementor/widgets/icon-list.php:1394 elementor/widgets/countdown.php:81
+#: elementor/widgets/countdown.php:120 elementor/widgets/countdown.php:131
+#: elementor/widgets/countdown.php:142 elementor/widgets/countdown.php:153
+#: elementor/widgets/countdown.php:164 elementor/widgets/countdown.php:176
+#: elementor/widgets/countdown.php:338 elementor/widgets/countdown.php:383
+#: elementor/widgets/countdown.php:460 elementor/widgets/heading.php:65
+#: elementor/widgets/heading.php:163 elementor/widgets/heading.php:250
+#: elementor/widgets/chart.php:128 elementor/widgets/ico-crypto.php:113
+#: elementor/widgets/download-file.php:282
+#: elementor/widgets/download-file.php:467
+#: elementor/widgets/blog-slider.php:128 elementor/widgets/blog-slider.php:140
+#: elementor/widgets/blog-slider.php:152
+msgid "Hide"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:3594
+msgid "Hide Details"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs_title.php:5
+#: template-parts/parts/breadcrumbs_title.php:9
+#: template-parts/parts/breadcrumbs.php:13
+#: template-parts/parts/breadcrumbs.php:13
+#: template-parts/parts/breadcrumbs.php:179
+msgid "Home"
+msgstr ""
+
+#: elementor/widgets/logo.php:50
+msgid "Home Page"
+msgstr ""
+
+#: elementor/widgets/countdown.php:244 elementor/widgets/countdown.php:246
+#: elementor/widgets/countdown.php:247
+msgid "Hour"
+msgstr ""
+
+#: elementor/widgets/countdown.php:91 elementor/widgets/countdown.php:94
+#: elementor/widgets/countdown.php:128 elementor/widgets/countdown.php:259
+#: elementor/widgets/countdown.php:261 elementor/widgets/countdown.php:262
+msgid "Hours"
+msgstr ""
+
+#: elementor/widgets/card.php:314 elementor/widgets/team.php:233
+#: elementor/widgets/team.php:334 elementor/widgets/team.php:442
+#: elementor/widgets/team.php:652 elementor/widgets/team.php:735
+#: elementor/widgets/team.php:833 elementor/widgets/sale-token.php:380
+#: elementor/widgets/sale-token.php:510 elementor/widgets/sale-token.php:609
+#: elementor/widgets/sale-token.php:697 elementor/widgets/road-map.php:1474
+#: elementor/widgets/road-map.php:1988 elementor/widgets/road-map.php:2141
+#: elementor/widgets/road-map.php:2222 elementor/widgets/road-map.php:2303
+#: elementor/widgets/road-map.php:2644 elementor/widgets/road-map.php:2958
+#: elementor/widgets/road-map.php:3052 elementor/widgets/road-map.php:3155
+#: elementor/widgets/road-map.php:3285 elementor/widgets/road-map.php:3363
+#: elementor/widgets/road-map.php:3441 elementor/widgets/road-map.php:3520
+#: elementor/widgets/road-map.php:3649 elementor/widgets/road-map.php:3814
+#: elementor/widgets/road-map.php:3954 elementor/widgets/icon.php:258
+#: elementor/widgets/icon.php:419 elementor/widgets/icon.php:861
+#: elementor/widgets/card-image.php:164 elementor/widgets/card-image.php:307
+#: elementor/widgets/card-image.php:393 elementor/widgets/card-image.php:467
+#: elementor/widgets/icon-list.php:394 elementor/widgets/icon-list.php:980
+#: elementor/widgets/icon-list.php:1188 elementor/widgets/icon-list.php:1335
+#: elementor/widgets/icon-list.php:1424 elementor/widgets/details.php:317
+#: elementor/widgets/details.php:659 elementor/widgets/details.php:961
+#: elementor/widgets/details.php:1041 elementor/widgets/choice-language.php:164
+#: elementor/widgets/choice-language.php:311
+#: elementor/widgets/choice-language.php:402
+#: elementor/widgets/video-popup.php:279 elementor/widgets/video-popup.php:377
+#: elementor/widgets/button-download.php:177
+#: elementor/widgets/button-download.php:228
+#: elementor/widgets/button-download.php:297
+#: elementor/widgets/button-download.php:384
+#: elementor/widgets/button-download.php:483
+#: elementor/widgets/countdown.php:784 elementor/widgets/heading.php:225
+#: elementor/widgets/heading.php:461 elementor/widgets/menu-footer.php:113
+#: elementor/widgets/menu-footer.php:211
+#: elementor/widgets/team-slider-2.php:503
+#: elementor/widgets/team-slider-2.php:595
+#: elementor/widgets/team-slider-2.php:761 elementor/widgets/boxes-list.php:199
+#: elementor/widgets/boxes-list.php:337 elementor/widgets/boxes-list.php:435
+#: elementor/widgets/boxes-list.php:522
+#: elementor/widgets/road-map_advanced.php:485
+#: elementor/widgets/road-map_advanced.php:602
+#: elementor/widgets/road-map_advanced.php:666
+#: elementor/widgets/road-map-slider.php:480
+#: elementor/widgets/road-map-slider.php:607
+#: elementor/widgets/road-map-slider.php:694
+#: elementor/widgets/road-map-slider.php:810
+#: elementor/widgets/road-map-slider.php:992 elementor/widgets/text-box.php:123
+#: elementor/widgets/download-file.php:779 elementor/widgets/card-token.php:162
+#: elementor/widgets/card-token.php:347 elementor/widgets/card-token.php:421
+#: elementor/widgets/team-slider.php:464 elementor/widgets/team-slider.php:711
+#: elementor/widgets/team-slider.php:786 elementor/widgets/team-slider.php:873
+#: elementor/widgets/team-slider.php:977 elementor/widgets/team-slider.php:1141
+#: elementor/widgets/blog-slider.php:641 elementor/widgets/blog-slider.php:854
+#: elementor/widgets/blog-slider.php:940 elementor/widgets/blog-slider.php:1099
+#: elementor/widgets/blog-slider.php:1309
+#: elementor/widgets/blog-slider.php:1496 elementor/widgets/author-box.php:249
+#: elementor/widgets/button.php:175 elementor/widgets/button.php:269
+#: elementor/widgets/button.php:368
+msgid "Hover"
+msgstr ""
+
+#: elementor/widgets/heading.php:109
+msgid "HTML Tag"
+msgstr ""
+
+#. URI of the theme
+msgid "https://themeforest.net/user/ovatheme/portfolio"
+msgstr ""
+
+#: elementor/widgets/team.php:103 elementor/widgets/team.php:139
+#: elementor/widgets/button-download.php:107
+#: elementor/widgets/team-slider-2.php:100
+#: elementor/widgets/simple-image-carousel.php:84
+#: elementor/widgets/simple-image-box.php:67 elementor/widgets/logo.php:66
+#: elementor/widgets/download-file.php:102
+#: elementor/widgets/team-slider.php:102 elementor/widgets/team-slider.php:124
+#: elementor/widgets/team-slider.php:146 elementor/widgets/author-box.php:116
+#: elementor/widgets/button.php:67
+msgid "https://your-link.com"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:78 elementor/widgets/ico-crypto.php:66
+msgid "ICO CRYPTO"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:22
+msgid "Ico Crypto"
+msgstr ""
+
+#: inc/class-elementor.php:634 elementor/widgets/card.php:63
+#: elementor/widgets/card.php:215 elementor/widgets/road-map.php:1320
+#: elementor/widgets/road-map.php:1421 elementor/widgets/icon.php:22
+#: elementor/widgets/icon.php:44 elementor/widgets/icon.php:347
+#: elementor/widgets/icon-list.php:350 elementor/widgets/icon-list.php:1136
+#: elementor/widgets/choice-language.php:280
+#: elementor/widgets/video-popup.php:53 elementor/widgets/video-popup.php:337
+#: elementor/widgets/button-download.php:58
+#: elementor/widgets/button-download.php:354
+#: elementor/widgets/icon-audio.php:104 elementor/widgets/ico-crypto.php:123
+#: elementor/widgets/road-map_advanced.php:244 elementor/widgets/video.php:153
+#: elementor/widgets/video.php:284 elementor/widgets/road-map-2.php:396
+#: elementor/widgets/button.php:335
+msgid "Icon"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:91
+msgid "Icon 1"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:113
+msgid "Icon 2"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:135
+msgid "Icon 3"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:21
+msgid "Icon Audio"
+msgstr ""
+
+#: elementor/widgets/icon.php:65 elementor/widgets/road-map_advanced.php:62
+#: elementor/widgets/download-file.php:91 elementor/widgets/button.php:80
+msgid "Icon Class"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:148
+msgid "Icon Color"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:276
+#: elementor/widgets/road-map-slider.php:261
+#: elementor/widgets/team-slider.php:382 elementor/widgets/blog-slider.php:317
+msgid "Icon Left"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:22
+msgid "Icon List"
+msgstr ""
+
+#: inc/class-elementor.php:1075 inc/class-elementor.php:1463
+msgid "Icon Options"
+msgstr ""
+
+#: elementor/widgets/card.php:73 elementor/widgets/icon-list.php:204
+msgid "Icon Position"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:288
+#: elementor/widgets/road-map-slider.php:273
+#: elementor/widgets/team-slider.php:394 elementor/widgets/blog-slider.php:329
+msgid "Icon Right"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:718
+msgid "Icon Style"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:278
+#: elementor/widgets/road-map-slider.php:263
+#: elementor/widgets/team-slider.php:384 elementor/widgets/blog-slider.php:319
+msgid "iconly-Arrow-Left-2 icli"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:290
+#: elementor/widgets/road-map-slider.php:275
+#: elementor/widgets/team-slider.php:396 elementor/widgets/blog-slider.php:331
+msgid "iconly-Arrow-Right-2 icli"
+msgstr ""
+
+#: elementor/widgets/download-file.php:93
+msgid "iconly-Download icbo"
+msgstr ""
+
+#: elementor/widgets/road-map.php:785
+msgid "iconly-Filter icbo"
+msgstr ""
+
+#: elementor/widgets/road-map.php:779
+msgid "iconly-Shield-Done icbo"
+msgstr ""
+
+#: elementor/widgets/team.php:188 elementor/widgets/author-box.php:207
+msgid "Icons"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:93
+msgid "ID"
+msgstr ""
+
+#: elementor/widgets/video.php:55
+msgid "ID Video"
+msgstr ""
+
+#: elementor/widgets/card-token.php:101
+msgid ""
+"If we detect a potential threat to your identity, we will alert you by text, "
+"email, phone or app"
+msgstr ""
+
+#: elementor/widgets/team.php:510 elementor/widgets/card-image.php:54
+#: elementor/widgets/card-image.php:246 elementor/widgets/video-popup.php:402
+#: elementor/widgets/logo.php:39 elementor/widgets/download-file.php:124
+#: elementor/widgets/card-token.php:51 elementor/widgets/card-token.php:244
+#: elementor/widgets/blog-slider.php:442
+msgid "Image"
+msgstr ""
+
+#: elementor/widgets/author-box.php:62
+msgid "Image Author"
+msgstr ""
+
+#: elementor/widgets/image-gallery.php:20
+msgid "Image Gallery"
+msgstr ""
+
+#: elementor/widgets/team.php:68
+msgid "Image Team"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:205
+msgid ""
+"In the last month of 2021, 2222 NFTs are distributed. Then, we will listing "
+"on marketplaces."
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:75
+msgid "In this time period"
+msgstr ""
+
+#: elementor/widgets/road-map.php:84 elementor/widgets/road-map.php:1042
+msgid ""
+"In this time period, our Intelligent and talent founders had a concept of "
+"creating our ICO to call for investment"
+msgstr ""
+
+#: elementor/widgets/road-map.php:152 elementor/widgets/road-map.php:162
+#: elementor/widgets/road-map.php:172
+msgid ""
+"In this time period, our Intelligent and talent founders had a concept of."
+msgstr ""
+
+#: elementor/widgets/road-map.php:147 elementor/widgets/road-map.php:157
+#: elementor/widgets/road-map.php:167
+msgid "In this time period, our Intelligent and talent founders had a concept."
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:197
+#: elementor/widgets/simple-image-carousel.php:209
+#: elementor/widgets/road-map-slider.php:182
+#: elementor/widgets/team-slider.php:317 elementor/widgets/blog-slider.php:222
+msgid "Infinite Loop"
+msgstr ""
+
+#: elementor/widgets/team.php:267 elementor/widgets/author-box.php:283
+msgid "Info"
+msgstr ""
+
+#: elementor/widgets/menu-nav.php:235
+msgid "Inline"
+msgstr ""
+
+#: inc/class-elementor.php:106
+msgid "Inline Block"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2802
+msgid "Install"
+msgstr ""
+
+#. %2$s: plugin name in screen reader markup
+#: install-resource/class-tgm-plugin-activation.php:2688
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#. 1: install status, 2: update status
+#: install-resource/class-tgm-plugin-activation.php:2427
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2404
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2575
+msgid "Installed version:"
+msgstr ""
+
+#. 1: plugin name, 2: action number 3: total number of actions.
+#: install-resource/class-tgm-plugin-activation.php:3597
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. 1: plugin name, 2: action number 3: total number of actions.
+#: install-resource/class-tgm-plugin-activation.php:3605
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. %s: plugin name.
+#: install-resource/class-tgm-plugin-activation.php:337
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:338
+#: elementor/widgets/road-map-slider.php:413
+msgid "Is not Done"
+msgstr ""
+
+#: template-parts/404.php:5 template-parts/post/content-none.php:14
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: elementor/widgets/menu-nav.php:289 elementor/widgets/road-map-2.php:837
+#: elementor/widgets/blog-slider.php:367
+msgid "Item"
+msgstr ""
+
+#: elementor/widgets/road-map.php:2353
+msgid "Item Before Desktop"
+msgstr ""
+
+#: elementor/widgets/road-map.php:2432
+msgid "Item Before Mobile"
+msgstr ""
+
+#: elementor/widgets/progress.php:204 elementor/widgets/progress.php:260
+msgid "Item Color"
+msgstr ""
+
+#: inc/class-elementor.php:1325
+msgid "Item Margin"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:164
+#: elementor/widgets/simple-image-carousel.php:174
+#: elementor/widgets/road-map-slider.php:149
+#: elementor/widgets/team-slider.php:284 elementor/widgets/blog-slider.php:189
+msgid "Item Number"
+msgstr ""
+
+#: inc/class-elementor.php:784 inc/class-elementor.php:1588
+msgid "Item Options"
+msgstr ""
+
+#: inc/class-elementor.php:1310
+msgid "Item Padding"
+msgstr ""
+
+#: elementor/widgets/road-map.php:141 elementor/widgets/road-map.php:762
+#: elementor/widgets/road-map.php:842 elementor/widgets/road-map.php:939
+#: elementor/widgets/road-map.php:1099 elementor/widgets/road-map.php:1954
+#: elementor/widgets/road-map.php:2342 elementor/widgets/icon-list.php:85
+#: elementor/widgets/icon-list.php:145 elementor/widgets/icon-list.php:255
+#: elementor/widgets/icon-list.php:292 elementor/widgets/icon-list.php:936
+#: elementor/widgets/icon-list.php:1085 elementor/widgets/details.php:172
+#: elementor/widgets/button-download.php:120
+#: elementor/widgets/button-download.php:441
+#: elementor/widgets/team-slider-2.php:108 elementor/widgets/chart.php:194
+#: elementor/widgets/ico-crypto.php:82 elementor/widgets/boxes-list.php:89
+#: elementor/widgets/road-map_advanced.php:80
+#: elementor/widgets/road-map_advanced.php:140
+#: elementor/widgets/road-map-slider.php:84
+#: elementor/widgets/road-map-2.php:180 elementor/widgets/team-slider.php:157
+#: elementor/widgets/team-slider.php:409
+msgid "Items"
+msgstr ""
+
+#: elementor/widgets/road-map.php:320
+msgid "Items 1"
+msgstr ""
+
+#: elementor/widgets/road-map.php:488
+msgid "Items 2"
+msgstr ""
+
+#: elementor/widgets/road-map.php:650
+msgid "Items 3"
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:83
+msgid "Items are separated by semicolons(;)"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:66
+msgid "Jan 15 - Feb 15"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:114
+msgid "Jane Cooper"
+msgstr ""
+
+#: elementor/widgets/text-background.php:53
+msgid "Jayon"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:89
+#: elementor/widgets/team-slider-2.php:542
+#: elementor/widgets/team-slider.php:748 elementor/widgets/author-box.php:85
+#: elementor/widgets/author-box.php:363
+msgid "Job"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:82
+msgid "Job Description"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:836
+msgid "Job Description Summary"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:73
+msgid "Job Title"
+msgstr ""
+
+#: elementor/widgets/heading.php:145 elementor/widgets/simple-image-box.php:121
+msgid "Justified"
+msgstr ""
+
+#: elementor/widgets/chart.php:167
+msgid "Label"
+msgstr ""
+
+#: elementor/widgets/countdown.php:990
+msgid "Labels"
+msgstr ""
+
+#: elementor/widgets/choice-language.php:103
+#: elementor/widgets/button-download.php:96
+msgid "Language"
+msgstr ""
+
+#: elementor/widgets/download-file.php:112
+#: elementor/widgets/download-file.php:868
+msgid "Language Text"
+msgstr ""
+
+#: inc/class-elementor.php:480
+msgid "Last Border Radius"
+msgstr ""
+
+#: inc/class-customize.php:305 inc/class-customize.php:357
+#: inc/class-customize.php:520 inc/class-customize.php:579
+#: elementor/widgets/countdown.php:185 elementor/widgets/menu-nav.php:227
+msgid "Layout"
+msgstr ""
+
+#: inc/class-elementor.php:148 inc/class-elementor.php:963
+#: elementor/widgets/card.php:77 elementor/widgets/card.php:120
+#: elementor/widgets/card.php:775 elementor/widgets/sale-token.php:96
+#: elementor/widgets/sale-token.php:126 elementor/widgets/road-map.php:999
+#: elementor/widgets/road-map.php:1611 elementor/widgets/road-map.php:2073
+#: elementor/widgets/road-map.php:2370 elementor/widgets/road-map.php:2534
+#: elementor/widgets/road-map.php:2831 elementor/widgets/road-map.php:3112
+#: elementor/widgets/icon.php:1083 elementor/widgets/menu-canvas.php:69
+#: elementor/widgets/progress.php:215 elementor/widgets/progress.php:271
+#: elementor/widgets/progress.php:400 elementor/widgets/icon-list.php:208
+#: elementor/widgets/icon-list.php:508 elementor/widgets/icon-list.php:703
+#: elementor/widgets/icon-list.php:884 elementor/widgets/details.php:86
+#: elementor/widgets/details.php:116 elementor/widgets/details.php:534
+#: elementor/widgets/details.php:751 elementor/widgets/video-popup.php:188
+#: elementor/widgets/button-download.php:71 elementor/widgets/countdown.php:901
+#: elementor/widgets/countdown.php:1126 elementor/widgets/countdown.php:1253
+#: elementor/widgets/heading.php:133 elementor/widgets/heading.php:369
+#: elementor/widgets/heading.php:556 elementor/widgets/chart.php:257
+#: elementor/widgets/simple-image-box.php:109
+#: elementor/widgets/boxes-list.php:156 elementor/widgets/header-banner.php:290
+#: elementor/widgets/logo.php:81 elementor/widgets/text-box.php:69
+#: elementor/widgets/menu-nav.php:252 elementor/widgets/download-file.php:392
+#: elementor/widgets/team-slider.php:421 elementor/widgets/line.php:83
+#: elementor/widgets/button.php:109
+msgid "Left"
+msgstr ""
+
+#: elementor/widgets/icon.php:1115
+msgid "Left Border"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:668
+msgid "Left Position"
+msgstr ""
+
+#: inc/class-hook.php:223
+msgid "Left Sidebar"
+msgstr ""
+
+#: elementor/widgets/chart.php:209
+msgid "Legal & Regulation"
+msgstr ""
+
+#: inc/class-customize.php:143
+msgid "Letter Spacing"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:163
+msgid "Lewandowsky"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:198 elementor/widgets/road-map.php:3699
+#: elementor/widgets/icon.php:900 elementor/widgets/details.php:251
+#: elementor/widgets/details.php:864 elementor/widgets/heading.php:160
+#: elementor/widgets/heading.php:426
+#: elementor/widgets/road-map_advanced.php:380
+#: elementor/widgets/road-map-slider.php:383 elementor/widgets/line.php:19
+#: elementor/widgets/line.php:40 elementor/widgets/line.php:107
+msgid "Line"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:110
+msgid "Line Before"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1220 elementor/widgets/road-map.php:1663
+#: elementor/widgets/progress.php:897 elementor/widgets/progress.php:1008
+#: elementor/widgets/simple-image-carousel.php:305
+#: elementor/widgets/simple-image-box.php:146
+#: elementor/widgets/road-map-2.php:592
+msgid "Line Color"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1234 elementor/widgets/road-map.php:1678
+#: elementor/widgets/road-map-2.php:607
+msgid "Line Color Not Done"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1282
+msgid "Line Height"
+msgstr ""
+
+#: inc/class-customize.php:123
+msgid "Line height"
+msgstr ""
+
+#: elementor/widgets/details.php:420
+msgid "Line Option"
+msgstr ""
+
+#: elementor/widgets/card.php:647 elementor/widgets/road-map.php:1575
+msgid "Line Options"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1248
+msgid "Line Width"
+msgstr ""
+
+#: elementor/widgets/road-map.php:2908 elementor/widgets/progress.php:506
+#: elementor/widgets/details.php:240 elementor/widgets/heading.php:247
+msgid "Linear Gradient"
+msgstr ""
+
+#: elementor/widgets/team.php:101 elementor/widgets/team.php:130
+#: elementor/widgets/icon.php:95 elementor/widgets/menu-canvas.php:136
+#: elementor/widgets/button-download.php:105 elementor/widgets/heading.php:94
+#: elementor/widgets/team-slider-2.php:98
+#: elementor/widgets/simple-image-carousel.php:79
+#: elementor/widgets/simple-image-box.php:62 elementor/widgets/logo.php:47
+#: elementor/widgets/logo.php:61 elementor/widgets/image-gallery.php:66
+#: elementor/widgets/menu-nav.php:75 elementor/widgets/menu-nav.php:167
+#: elementor/widgets/download-file.php:100 elementor/widgets/author-box.php:107
+#: elementor/widgets/button.php:65
+msgid "Link"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:100
+msgid "Link 1"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:122
+msgid "Link 2"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:144
+msgid "Link 3"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:166 elementor/widgets/menu-nav.php:105
+#: elementor/widgets/menu-nav.php:193
+msgid "Link Active"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:153 elementor/widgets/menu-nav.php:92
+#: elementor/widgets/menu-nav.php:180
+msgid "Link Hover"
+msgstr ""
+
+#: elementor/widgets/icon.php:788
+msgid "Link Style"
+msgstr ""
+
+#: elementor/widgets/video.php:79
+msgid "Link Youtube"
+msgstr ""
+
+#: elementor/widgets/team.php:169 elementor/widgets/author-box.php:142
+msgid "Linkedin"
+msgstr ""
+
+#: elementor/widgets/team.php:146 elementor/widgets/author-box.php:124
+msgid "List Title Icon"
+msgstr ""
+
+#: inc/class-elementor.php:770
+msgid "List-item"
+msgstr ""
+
+#: customize/custom-control/google-font.php:122
+msgid "Load Font Weight"
+msgstr ""
+
+#: elementor/widgets/logo.php:19
+msgid "Logo"
+msgstr ""
+
+#: inc/class-customize.php:43
+msgid "Logo Default"
+msgstr ""
+
+#: elementor/widgets/icon.php:166 elementor/widgets/video-popup.php:127
+#: elementor/widgets/video.php:208
+msgid "Loop"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:90
+#: elementor/widgets/road-map-slider.php:95
+#: elementor/widgets/road-map-slider.php:100
+#: elementor/widgets/road-map-slider.php:105
+#: elementor/widgets/road-map-slider.php:110
+#: elementor/widgets/road-map-slider.php:115
+#: elementor/widgets/road-map-slider.php:120
+#: elementor/widgets/road-map-slider.php:125
+#: elementor/widgets/road-map-slider.php:130
+msgid "Lorem Ipsum is simply dummy text of the"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:165 elementor/widgets/team-slider.php:177
+#: elementor/widgets/team-slider.php:189 elementor/widgets/team-slider.php:201
+#: elementor/widgets/team-slider.php:213 elementor/widgets/team-slider.php:225
+#: elementor/widgets/team-slider.php:237 elementor/widgets/team-slider.php:249
+msgid "Lorem Ipsum is simply dummy text of the printing and"
+msgstr ""
+
+#: elementor/widgets/heading.php:87
+msgid ""
+"Lorem Ipsum is simply dummy text of the printing and typesetting industry"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:262 elementor/widgets/icon-list.php:267
+#: elementor/widgets/icon-list.php:272 elementor/widgets/icon-list.php:277
+msgid "Lorem Ipsum is simply dummy text of the printing and."
+msgstr ""
+
+#: install-resource/active-plugins.php:23
+msgid "Mailchimp for wp"
+msgstr ""
+
+#: inc/class-widgets.php:20 inc/class-widgets.php:22
+msgid "Main Sidebar"
+msgstr ""
+
+#: elementor/widgets/card-image.php:108
+msgid "Make a separate transaction"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:266
+msgid "Manage your Wallet"
+msgstr ""
+
+#: inc/class-elementor.php:510 inc/class-elementor.php:806
+#: inc/class-elementor.php:1059 inc/class-elementor.php:1295
+#: inc/class-elementor.php:1438 inc/class-elementor.php:1575
+#: inc/class-elementor.php:1604 elementor/widgets/card.php:549
+#: elementor/widgets/card.php:632 elementor/widgets/card.php:809
+#: elementor/widgets/card.php:893 elementor/widgets/team.php:595
+#: elementor/widgets/team.php:676 elementor/widgets/team.php:759
+#: elementor/widgets/team.php:924 elementor/widgets/sale-token.php:183
+#: elementor/widgets/sale-token.php:255 elementor/widgets/sale-token.php:299
+#: elementor/widgets/sale-token.php:444 elementor/widgets/sale-token.php:554
+#: elementor/widgets/sale-token.php:642 elementor/widgets/sale-token.php:730
+#: elementor/widgets/road-map.php:1562 elementor/widgets/road-map.php:1916
+#: elementor/widgets/road-map.php:2023 elementor/widgets/road-map.php:2163
+#: elementor/widgets/road-map.php:2244 elementor/widgets/road-map.php:2325
+#: elementor/widgets/road-map.php:2708 elementor/widgets/road-map.php:3003
+#: elementor/widgets/road-map.php:3081 elementor/widgets/road-map.php:3219
+#: elementor/widgets/road-map.php:3306 elementor/widgets/road-map.php:3384
+#: elementor/widgets/road-map.php:3462 elementor/widgets/road-map.php:4039
+#: elementor/widgets/icon.php:322 elementor/widgets/icon.php:600
+#: elementor/widgets/icon.php:643 elementor/widgets/icon.php:670
+#: elementor/widgets/icon.php:775 elementor/widgets/icon.php:883
+#: elementor/widgets/card-image.php:422 elementor/widgets/card-image.php:496
+#: elementor/widgets/progress.php:690 elementor/widgets/progress.php:785
+#: elementor/widgets/progress.php:963 elementor/widgets/progress.php:1074
+#: elementor/widgets/icon-list.php:478 elementor/widgets/icon-list.php:738
+#: elementor/widgets/icon-list.php:919 elementor/widgets/icon-list.php:1069
+#: elementor/widgets/icon-list.php:1267 elementor/widgets/icon-list.php:1356
+#: elementor/widgets/icon-list.php:1445 elementor/widgets/details.php:720
+#: elementor/widgets/details.php:984 elementor/widgets/details.php:1064
+#: elementor/widgets/button-download.php:338
+#: elementor/widgets/button-download.php:425
+#: elementor/widgets/countdown.php:974 elementor/widgets/countdown.php:1029
+#: elementor/widgets/countdown.php:1214 elementor/widgets/countdown.php:1294
+#: elementor/widgets/heading.php:291 elementor/widgets/heading.php:392
+#: elementor/widgets/heading.php:508 elementor/widgets/heading.php:750
+#: elementor/widgets/menu-footer.php:134 elementor/widgets/menu-footer.php:232
+#: elementor/widgets/team-slider-2.php:433
+#: elementor/widgets/team-slider-2.php:525
+#: elementor/widgets/team-slider-2.php:617
+#: elementor/widgets/team-slider-2.php:866 elementor/widgets/ico-crypto.php:265
+#: elementor/widgets/boxes-list.php:263 elementor/widgets/boxes-list.php:381
+#: elementor/widgets/boxes-list.php:468 elementor/widgets/boxes-list.php:555
+#: elementor/widgets/boxes-list.php:627
+#: elementor/widgets/road-map-slider.php:434
+#: elementor/widgets/road-map-slider.php:544
+#: elementor/widgets/road-map-slider.php:640
+#: elementor/widgets/road-map-slider.php:727 elementor/widgets/text-box.php:183
+#: elementor/widgets/text-box.php:226 elementor/widgets/text-box.php:269
+#: elementor/widgets/download-file.php:249
+#: elementor/widgets/download-file.php:671
+#: elementor/widgets/download-file.php:714
+#: elementor/widgets/download-file.php:895 elementor/widgets/card-token.php:303
+#: elementor/widgets/card-token.php:376 elementor/widgets/card-token.php:450
+#: elementor/widgets/road-map-2.php:305 elementor/widgets/road-map-2.php:818
+#: elementor/widgets/team-slider.php:657 elementor/widgets/team-slider.php:732
+#: elementor/widgets/team-slider.php:807 elementor/widgets/team-slider.php:894
+#: elementor/widgets/team-slider.php:1040
+#: elementor/widgets/team-slider.php:1246 elementor/widgets/line.php:156
+#: elementor/widgets/blog-slider.php:417 elementor/widgets/blog-slider.php:662
+#: elementor/widgets/blog-slider.php:706 elementor/widgets/blog-slider.php:747
+#: elementor/widgets/blog-slider.php:875 elementor/widgets/blog-slider.php:1004
+#: elementor/widgets/blog-slider.php:1402 elementor/widgets/author-box.php:192
+#: elementor/widgets/author-box.php:351 elementor/widgets/button.php:310
+#: elementor/widgets/button.php:462
+msgid "Margin"
+msgstr ""
+
+#: elementor/widgets/countdown.php:962
+msgid "Margin (not last-child)"
+msgstr ""
+
+#: elementor/widgets/heading.php:541
+msgid "Margin After"
+msgstr ""
+
+#: elementor/widgets/heading.php:526
+msgid "Margin Before"
+msgstr ""
+
+#: elementor/widgets/progress.php:978
+msgid "Margin Item"
+msgstr ""
+
+#: inc/class-elementor.php:592
+msgid "Margin Mobile"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:854
+#: elementor/widgets/road-map-slider.php:916
+#: elementor/widgets/team-slider.php:1234
+#: elementor/widgets/blog-slider.php:1205
+msgid "Margin Next"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:842
+#: elementor/widgets/road-map-slider.php:904
+#: elementor/widgets/team-slider.php:1222
+#: elementor/widgets/blog-slider.php:1193
+#: elementor/widgets/blog-slider.php:1390
+msgid "Margin Prev"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:154
+#: elementor/widgets/simple-image-carousel.php:154
+#: elementor/widgets/team-slider.php:274 elementor/widgets/blog-slider.php:179
+msgid "Margin Right Items"
+msgstr ""
+
+#: inc/class-elementor.php:821
+msgid "Marker Options"
+msgstr ""
+
+#: elementor/widgets/chart.php:169 elementor/widgets/chart.php:229
+msgid "Marketing"
+msgstr ""
+
+#: elementor/widgets/details.php:182
+msgid "Marketing & General"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:199
+msgid ""
+"Marketing team made a marketing strategy and built a community of people "
+"love our NFTs."
+msgstr ""
+
+#: elementor/widgets/video-popup.php:437
+#: elementor/widgets/team-slider-2.php:347
+#: elementor/widgets/download-file.php:167
+#: elementor/widgets/team-slider.php:585 elementor/widgets/blog-slider.php:499
+msgid "Max Width"
+msgstr ""
+
+#: template-parts/header-default.php:22 elementor/widgets/menu-footer.php:44
+#: elementor/widgets/menu-footer.php:72 elementor/widgets/menu-nav.php:16
+#: elementor/widgets/menu-nav.php:219 elementor/widgets/menu-nav.php:329
+msgid "Menu"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:117
+msgid "Menu Background"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:16
+msgid "Menu Canvas"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:65
+msgid "Menu Direction"
+msgstr ""
+
+#: elementor/widgets/menu-footer.php:20
+msgid "Menu Footer"
+msgstr ""
+
+#: elementor/widgets/countdown.php:348 elementor/widgets/countdown.php:1092
+msgid "Message"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:678
+msgid "Meta"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2583
+msgid "Minimum required version:"
+msgstr ""
+
+#: elementor/widgets/countdown.php:274 elementor/widgets/countdown.php:276
+#: elementor/widgets/countdown.php:277
+msgid "Minute"
+msgstr ""
+
+#: elementor/widgets/countdown.php:104 elementor/widgets/countdown.php:107
+#: elementor/widgets/countdown.php:139 elementor/widgets/countdown.php:289
+#: elementor/widgets/countdown.php:291 elementor/widgets/countdown.php:292
+msgid "Minutes"
+msgstr ""
+
+#: elementor/widgets/road-map.php:769
+msgid "Mobie payment made easy"
+msgstr ""
+
+#: inc/class-elementor.php:292
+msgid "Mobile"
+msgstr ""
+
+#: elementor/widgets/details.php:178 elementor/widgets/text-box.php:58
+msgid "Mobile ad Platform"
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:305
+msgid "Mobile Line Color"
+msgstr ""
+
+#: elementor/widgets/logo.php:173
+msgid "Mobile Logo"
+msgstr ""
+
+#: elementor/widgets/logo.php:208
+msgid "Mobile Logo Height"
+msgstr ""
+
+#: elementor/widgets/logo.php:188
+msgid "Mobile Logo Width"
+msgstr ""
+
+#: elementor/widgets/card.php:99 elementor/widgets/card-image.php:70
+#: elementor/widgets/card-token.php:68 elementor/widgets/card-token.php:90
+msgid "Mobile payment make easy"
+msgstr ""
+
+#: elementor/widgets/icon.php:194 elementor/widgets/video-popup.php:155
+msgid "Modest Branding"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:73
+msgid "Month"
+msgstr ""
+
+#: inc/class-elementor.php:76
+msgid "Move Down"
+msgstr ""
+
+#: inc/class-elementor.php:77
+msgid "Move Left"
+msgstr ""
+
+#: inc/class-elementor.php:78
+msgid "Move Right"
+msgstr ""
+
+#: inc/class-elementor.php:75
+msgid "Move Up"
+msgstr ""
+
+#: elementor/widgets/details.php:65
+msgid "Munber of tokens for sale"
+msgstr ""
+
+#: elementor/widgets/icon.php:152 elementor/widgets/video-popup.php:113
+#: elementor/widgets/video.php:194
+msgid "Mute"
+msgstr ""
+
+#: elementor/widgets/progress.php:68
+msgid "My Skill"
+msgstr ""
+
+#: elementor/widgets/video.php:57
+msgid "my-video"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:80
+#: elementor/widgets/team-slider-2.php:450 elementor/widgets/team-slider.php:64
+#: elementor/widgets/team-slider.php:673 elementor/widgets/author-box.php:76
+#: elementor/widgets/author-box.php:312
+msgid "Name"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:94
+msgid "Name color, hex (#....), rgb color"
+msgstr ""
+
+#: elementor/widgets/choice-language.php:73
+#: elementor/widgets/choice-language.php:93
+msgid "Nation"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:634
+#: elementor/widgets/road-map-slider.php:743
+#: elementor/widgets/team-slider.php:1056
+#: elementor/widgets/blog-slider.php:1029
+#: elementor/widgets/blog-slider.php:1221
+msgid "Nav"
+msgstr ""
+
+#: inc/class-customize.php:326 elementor/widgets/road-map.php:94
+#: elementor/widgets/road-map.php:234 elementor/widgets/road-map.php:402
+#: elementor/widgets/road-map.php:564 elementor/widgets/road-map.php:1052
+#: elementor/widgets/icon.php:141 elementor/widgets/icon.php:155
+#: elementor/widgets/icon.php:169 elementor/widgets/icon.php:183
+#: elementor/widgets/icon.php:197 elementor/widgets/icon.php:211
+#: elementor/widgets/details.php:243 elementor/widgets/details.php:254
+#: elementor/widgets/video-popup.php:102 elementor/widgets/video-popup.php:116
+#: elementor/widgets/video-popup.php:130 elementor/widgets/video-popup.php:144
+#: elementor/widgets/video-popup.php:158 elementor/widgets/video-popup.php:172
+#: elementor/widgets/team-slider-2.php:188
+#: elementor/widgets/team-slider-2.php:202
+#: elementor/widgets/team-slider-2.php:216
+#: elementor/widgets/team-slider-2.php:244
+#: elementor/widgets/team-slider-2.php:267
+#: elementor/widgets/simple-image-carousel.php:199
+#: elementor/widgets/simple-image-carousel.php:214
+#: elementor/widgets/simple-image-carousel.php:228
+#: elementor/widgets/simple-image-carousel.php:265
+#: elementor/widgets/road-map_advanced.php:93
+#: elementor/widgets/road-map-slider.php:76
+#: elementor/widgets/road-map-slider.php:173
+#: elementor/widgets/road-map-slider.php:187
+#: elementor/widgets/road-map-slider.php:201
+#: elementor/widgets/road-map-slider.php:238
+#: elementor/widgets/road-map-slider.php:252 elementor/widgets/video.php:119
+#: elementor/widgets/video.php:183 elementor/widgets/video.php:197
+#: elementor/widgets/video.php:211 elementor/widgets/video.php:225
+#: elementor/widgets/road-map-2.php:87 elementor/widgets/road-map-2.php:133
+#: elementor/widgets/team-slider.php:308 elementor/widgets/team-slider.php:322
+#: elementor/widgets/team-slider.php:336 elementor/widgets/team-slider.php:373
+#: elementor/widgets/blog-slider.php:213 elementor/widgets/blog-slider.php:227
+#: elementor/widgets/blog-slider.php:241 elementor/widgets/blog-slider.php:278
+#: elementor/widgets/blog-slider.php:292 elementor/widgets/blog-slider.php:453
+msgid "No"
+msgstr ""
+
+#. 1: plugin name.
+#: install-resource/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:3019
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2885
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2887
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2618
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2993
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2842
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2844
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/class-hook.php:221
+msgid "No Sidebar"
+msgstr ""
+
+#: elementor/widgets/card-token.php:95
+msgid "No transaction fee"
+msgstr ""
+
+#: elementor/widgets/road-map.php:775
+msgid "No transaction free"
+msgstr ""
+
+#: inc/class-elementor.php:131 elementor/widgets/logo.php:51
+msgid "None"
+msgstr ""
+
+#: elementor/widgets/card.php:224 elementor/widgets/team.php:201
+#: elementor/widgets/team.php:280 elementor/widgets/team.php:392
+#: elementor/widgets/team.php:629 elementor/widgets/team.php:712
+#: elementor/widgets/team.php:798 elementor/widgets/sale-token.php:360
+#: elementor/widgets/sale-token.php:479 elementor/widgets/sale-token.php:589
+#: elementor/widgets/sale-token.php:677 elementor/widgets/road-map.php:115
+#: elementor/widgets/road-map.php:255 elementor/widgets/road-map.php:294
+#: elementor/widgets/road-map.php:423 elementor/widgets/road-map.php:462
+#: elementor/widgets/road-map.php:585 elementor/widgets/road-map.php:624
+#: elementor/widgets/road-map.php:736 elementor/widgets/road-map.php:1073
+#: elementor/widgets/road-map.php:1442 elementor/widgets/road-map.php:1967
+#: elementor/widgets/road-map.php:2120 elementor/widgets/road-map.php:2201
+#: elementor/widgets/road-map.php:2282 elementor/widgets/road-map.php:2613
+#: elementor/widgets/road-map.php:2922 elementor/widgets/road-map.php:3032
+#: elementor/widgets/road-map.php:3135 elementor/widgets/road-map.php:3265
+#: elementor/widgets/road-map.php:3343 elementor/widgets/road-map.php:3421
+#: elementor/widgets/road-map.php:3499 elementor/widgets/road-map.php:3559
+#: elementor/widgets/road-map.php:3712 elementor/widgets/road-map.php:3783
+#: elementor/widgets/road-map.php:3923 elementor/widgets/icon.php:112
+#: elementor/widgets/icon.php:238 elementor/widgets/icon.php:356
+#: elementor/widgets/icon.php:840 elementor/widgets/card-image.php:144
+#: elementor/widgets/card-image.php:287 elementor/widgets/card-image.php:373
+#: elementor/widgets/card-image.php:447 elementor/widgets/icon-list.php:363
+#: elementor/widgets/icon-list.php:949 elementor/widgets/icon-list.php:1157
+#: elementor/widgets/icon-list.php:1315 elementor/widgets/icon-list.php:1404
+#: elementor/widgets/details.php:267 elementor/widgets/details.php:611
+#: elementor/widgets/details.php:939 elementor/widgets/details.php:1019
+#: elementor/widgets/choice-language.php:131
+#: elementor/widgets/choice-language.php:290
+#: elementor/widgets/choice-language.php:369
+#: elementor/widgets/video-popup.php:259 elementor/widgets/video-popup.php:357
+#: elementor/widgets/button-download.php:157
+#: elementor/widgets/button-download.php:208
+#: elementor/widgets/button-download.php:277
+#: elementor/widgets/button-download.php:364
+#: elementor/widgets/button-download.php:451
+#: elementor/widgets/countdown.php:742 elementor/widgets/heading.php:204
+#: elementor/widgets/heading.php:436 elementor/widgets/menu-footer.php:93
+#: elementor/widgets/menu-footer.php:191
+#: elementor/widgets/team-slider-2.php:482
+#: elementor/widgets/team-slider-2.php:574
+#: elementor/widgets/team-slider-2.php:712 elementor/widgets/boxes-list.php:179
+#: elementor/widgets/boxes-list.php:306 elementor/widgets/boxes-list.php:415
+#: elementor/widgets/boxes-list.php:502
+#: elementor/widgets/road-map_advanced.php:114
+#: elementor/widgets/road-map_advanced.php:262
+#: elementor/widgets/road-map_advanced.php:390
+#: elementor/widgets/road-map_advanced.php:465
+#: elementor/widgets/road-map_advanced.php:581
+#: elementor/widgets/road-map_advanced.php:645
+#: elementor/widgets/road-map-slider.php:460
+#: elementor/widgets/road-map-slider.php:587
+#: elementor/widgets/road-map-slider.php:674
+#: elementor/widgets/road-map-slider.php:779
+#: elementor/widgets/road-map-slider.php:942 elementor/widgets/text-box.php:103
+#: elementor/widgets/download-file.php:748 elementor/widgets/card-token.php:142
+#: elementor/widgets/card-token.php:327 elementor/widgets/card-token.php:401
+#: elementor/widgets/road-map-2.php:154 elementor/widgets/team-slider.php:444
+#: elementor/widgets/team-slider.php:691 elementor/widgets/team-slider.php:766
+#: elementor/widgets/team-slider.php:853 elementor/widgets/team-slider.php:946
+#: elementor/widgets/team-slider.php:1092 elementor/widgets/blog-slider.php:621
+#: elementor/widgets/blog-slider.php:834 elementor/widgets/blog-slider.php:909
+#: elementor/widgets/blog-slider.php:1068
+#: elementor/widgets/blog-slider.php:1260
+#: elementor/widgets/blog-slider.php:1428 elementor/widgets/author-box.php:217
+#: elementor/widgets/button.php:144 elementor/widgets/button.php:249
+#: elementor/widgets/button.php:348
+msgid "Normal"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2400
+msgid "Not Installed"
+msgstr ""
+
+#: elementor/widgets/progress.php:875
+msgid "Notes"
+msgstr ""
+
+#: elementor/widgets/countdown.php:337
+msgid "Nothing"
+msgstr ""
+
+#: template-parts/post/content-none.php:3
+msgid "Nothing Found"
+msgstr ""
+
+#: elementor/widgets/road-map.php:696 elementor/widgets/road-map.php:2099
+msgid "Number"
+msgstr ""
+
+#: elementor/widgets/simple-image-carousel.php:176
+msgid "Number Item"
+msgstr ""
+
+#: install-resource/active-plugins.php:33
+msgid "One click demo import"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:102
+msgid "One Pager"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:261
+msgid "Online Buy & Sell"
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:455
+msgid "Only in Desktop"
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:687
+msgid "Only in Mobile"
+msgstr ""
+
+#: elementor/widgets/team.php:560 elementor/widgets/heading.php:404
+#: elementor/widgets/team-slider-2.php:741
+#: elementor/widgets/team-slider-2.php:801 elementor/widgets/video.php:324
+#: elementor/widgets/team-slider.php:1121
+#: elementor/widgets/team-slider.php:1181
+#: elementor/widgets/blog-slider.php:1289
+#: elementor/widgets/blog-slider.php:1338
+msgid "Opacity"
+msgstr ""
+
+#: elementor/widgets/road-map.php:668 elementor/widgets/chart.php:219
+#: elementor/widgets/road-map_advanced.php:196
+msgid "Operational"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:101
+msgid "Order"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:87
+msgid "Order By"
+msgstr ""
+
+#: inc/class-elementor.php:759
+msgid "Ova Accordion"
+msgstr ""
+
+#: inc/class-elementor.php:1634
+msgid "Ova Social Icon"
+msgstr ""
+
+#: inc/class-elementor.php:95
+msgid "Ova Tabs"
+msgstr ""
+
+#: inc/class-elementor.php:1355
+msgid "Ova Toggle"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:153
+msgid "ovaicomoon-binance-coin"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:150
+msgid "ovaicomoon-bitcoin"
+msgstr ""
+
+#: elementor/widgets/road-map.php:767
+msgid "ovaicomoon-cellphone"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:159
+msgid "ovaicomoon-kyber-network"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:156
+msgid "ovaicomoon-paypal"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:270
+msgid "ovaicomoon-people"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:275
+msgid "ovaicomoon-receipt-disscount"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:260
+msgid "ovaicomoon-shopping-cart"
+msgstr ""
+
+#: elementor/widgets/road-map.php:773
+msgid "ovaicomoon-wallet"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:265
+msgid "ovaicomoon-wallet-3"
+msgstr ""
+
+#: elementor/widgets/team.php:165 elementor/widgets/team-slider.php:93
+#: elementor/widgets/team-slider.php:166 elementor/widgets/team-slider.php:178
+#: elementor/widgets/team-slider.php:190 elementor/widgets/team-slider.php:202
+#: elementor/widgets/team-slider.php:214 elementor/widgets/team-slider.php:226
+#: elementor/widgets/team-slider.php:238 elementor/widgets/team-slider.php:250
+#: elementor/widgets/author-box.php:148
+msgid "ovaicon-facebook-logo-1"
+msgstr ""
+
+#: elementor/widgets/card.php:65
+msgid "ovaicon-page-blank"
+msgstr ""
+
+#: elementor/widgets/team.php:122 elementor/widgets/team.php:160
+#: elementor/widgets/team-slider.php:115 elementor/widgets/team-slider.php:168
+#: elementor/widgets/team-slider.php:180 elementor/widgets/team-slider.php:192
+#: elementor/widgets/team-slider.php:204 elementor/widgets/team-slider.php:216
+#: elementor/widgets/team-slider.php:228 elementor/widgets/team-slider.php:240
+#: elementor/widgets/team-slider.php:252 elementor/widgets/author-box.php:99
+#: elementor/widgets/author-box.php:138
+msgid "ovaicon-twitter"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:88
+msgid "ovaicon-user-2"
+msgstr ""
+
+#: install-resource/active-plugins.php:38
+msgid "OvaTheme Framework"
+msgstr ""
+
+#: elementor/widgets/video.php:116 elementor/widgets/video.php:238
+msgid "Overlay"
+msgstr ""
+
+#: inc/class-elementor.php:495 inc/class-elementor.php:619
+#: elementor/widgets/card.php:201 elementor/widgets/card.php:534
+#: elementor/widgets/team.php:493 elementor/widgets/sale-token.php:432
+#: elementor/widgets/sale-token.php:542 elementor/widgets/sale-token.php:630
+#: elementor/widgets/sale-token.php:718 elementor/widgets/road-map.php:1549
+#: elementor/widgets/road-map.php:1902 elementor/widgets/road-map.php:2010
+#: elementor/widgets/road-map.php:2696 elementor/widgets/road-map.php:3207
+#: elementor/widgets/road-map.php:3877 elementor/widgets/road-map.php:3997
+#: elementor/widgets/icon.php:310 elementor/widgets/icon.php:628
+#: elementor/widgets/icon.php:762 elementor/widgets/card-image.php:232
+#: elementor/widgets/card-image.php:349 elementor/widgets/progress.php:675
+#: elementor/widgets/progress.php:770 elementor/widgets/progress.php:948
+#: elementor/widgets/progress.php:1059 elementor/widgets/icon-list.php:466
+#: elementor/widgets/icon-list.php:560 elementor/widgets/icon-list.php:1057
+#: elementor/widgets/details.php:408 elementor/widgets/details.php:708
+#: elementor/widgets/details.php:839 elementor/widgets/choice-language.php:261
+#: elementor/widgets/choice-language.php:458
+#: elementor/widgets/button-download.php:250
+#: elementor/widgets/button-download.php:326
+#: elementor/widgets/button-download.php:413
+#: elementor/widgets/button-download.php:533
+#: elementor/widgets/countdown.php:445 elementor/widgets/countdown.php:950
+#: elementor/widgets/countdown.php:1017 elementor/widgets/countdown.php:1076
+#: elementor/widgets/countdown.php:1202 elementor/widgets/countdown.php:1282
+#: elementor/widgets/heading.php:279 elementor/widgets/heading.php:738
+#: elementor/widgets/menu-footer.php:146 elementor/widgets/menu-footer.php:244
+#: elementor/widgets/icon-audio.php:206 elementor/widgets/ico-crypto.php:253
+#: elementor/widgets/simple-image-carousel.php:319
+#: elementor/widgets/simple-image-box.php:157
+#: elementor/widgets/boxes-list.php:251 elementor/widgets/boxes-list.php:369
+#: elementor/widgets/boxes-list.php:456 elementor/widgets/boxes-list.php:543
+#: elementor/widgets/road-map_advanced.php:538
+#: elementor/widgets/road-map-slider.php:532
+#: elementor/widgets/road-map-slider.php:628
+#: elementor/widgets/road-map-slider.php:715 elementor/widgets/menu-nav.php:273
+#: elementor/widgets/menu-nav.php:297 elementor/widgets/download-file.php:842
+#: elementor/widgets/card-token.php:230 elementor/widgets/road-map-2.php:293
+#: elementor/widgets/road-map-2.php:803 elementor/widgets/team-slider.php:516
+#: elementor/widgets/blog-slider.php:405 elementor/widgets/blog-slider.php:587
+#: elementor/widgets/blog-slider.php:694 elementor/widgets/blog-slider.php:992
+#: elementor/widgets/author-box.php:291 elementor/widgets/button.php:298
+#: elementor/widgets/button.php:450
+msgid "Padding"
+msgstr ""
+
+#: inc/class-elementor.php:577
+msgid "Padding Mobile"
+msgstr ""
+
+#: template-parts/page.php:24
+msgid "Page"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs.php:129
+msgid "Page not found"
+msgstr ""
+
+#: template-parts/page.php:20 template-parts/parts/content.php:4
+msgid "Pages:"
+msgstr ""
+
+#: elementor/widgets/menu-nav.php:67
+msgid "Parent Menu"
+msgstr ""
+
+#: elementor/widgets/chart.php:204
+msgid "Partner/Investor"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:183
+#: elementor/widgets/simple-image-carousel.php:194
+#: elementor/widgets/road-map-slider.php:168
+#: elementor/widgets/team-slider.php:303 elementor/widgets/blog-slider.php:208
+msgid "Pause on Hover"
+msgstr ""
+
+#: elementor/widgets/progress.php:148 elementor/widgets/progress.php:484
+#: elementor/widgets/chart.php:176
+msgid "Percent"
+msgstr ""
+
+#: elementor/widgets/progress.php:805 elementor/widgets/road-map-2.php:101
+#: elementor/widgets/road-map-2.php:230
+msgid "Percentage"
+msgstr ""
+
+#: elementor/widgets/icon.php:114
+msgid "Phone"
+msgstr ""
+
+#: elementor/widgets/chart.php:57
+msgid "Pie"
+msgstr ""
+
+#: elementor/widgets/icon.php:180 elementor/widgets/video-popup.php:141
+#: elementor/widgets/video.php:222
+msgid "Player Controls"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:1019
+#: install-resource/class-tgm-plugin-activation.php:1022
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2632
+msgid "Plugin"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:1206
+#: install-resource/class-tgm-plugin-activation.php:3033
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:394
+#: install-resource/class-tgm-plugin-activation.php:3244
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:3243
+msgid "Plugin activation failed."
+msgstr ""
+
+#. 1: plugin name.
+#: install-resource/class-tgm-plugin-activation.php:399
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#. 1: number of plugins.
+#: install-resource/class-tgm-plugin-activation.php:2473
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: elementor/widgets/progress.php:531
+msgid "Point Options"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:288
+msgid "Points"
+msgstr ""
+
+#: inc/class-elementor.php:82
+msgid "PopUp"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:301
+msgid "Position"
+msgstr ""
+
+#: elementor/widgets/progress.php:230
+msgid "Pre Sale"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2383
+msgid "Pre-Packaged"
+msgstr ""
+
+#: elementor/widgets/road-map.php:338
+#: elementor/widgets/road-map_advanced.php:161
+msgid "Pre-Sale"
+msgstr ""
+
+#: inc/class-customize.php:320
+msgid "Preload"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:82 elementor/widgets/sale-token.php:270
+#: elementor/widgets/sale-token.php:656
+msgid "Price"
+msgstr ""
+
+#: inc/class-customize.php:267
+msgid "Primary"
+msgstr ""
+
+#: inc/class-customize.php:158 inc/class-customize.php:174
+msgid "Primary Font"
+msgstr ""
+
+#: inc/class-main.php:84
+msgid "Primary Menu"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:98
+msgid "Privaci & Policy"
+msgstr ""
+
+#: elementor/widgets/chart.php:224
+msgid "Product Develoment"
+msgstr ""
+
+#: elementor/widgets/progress.php:22 elementor/widgets/progress.php:45
+msgid "Progress"
+msgstr ""
+
+#: elementor/widgets/progress.php:331
+msgid "Progress Bar"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:88
+msgid "Progress Color"
+msgstr ""
+
+#: elementor/widgets/details.php:190
+msgid "Promotion/Marketing"
+msgstr ""
+
+#: elementor/widgets/road-map.php:781 elementor/widgets/card-token.php:100
+msgid "Protect the identity"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:72
+msgid "Quarter"
+msgstr ""
+
+#: elementor/widgets/progress.php:83
+msgid "Raised - "
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:134
+#: elementor/widgets/team-slider.php:199 elementor/widgets/team-slider.php:247
+msgid "Ralph Edwards"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:118
+msgid "Read More"
+msgstr ""
+
+#: template-parts/parts/readmore.php:2
+msgid "Read more"
+msgstr ""
+
+#: template-parts/post/content-none.php:10
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: elementor/widgets/card-image.php:97
+msgid "Reclaiming disk space"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2361
+msgid "Recommended"
+msgstr ""
+
+#: elementor/widgets/author-box.php:392
+msgid "Rectangle"
+msgstr ""
+
+#: elementor/widgets/countdown.php:339
+msgid "Redirect"
+msgstr ""
+
+#: elementor/widgets/countdown.php:364
+msgid "Redirect URL"
+msgstr ""
+
+#: elementor/widgets/card-image.php:98
+msgid "Remove old transactions"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2358
+msgid "Required"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2412
+msgid "Required Update not Available"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2415
+msgid "Requires Update"
+msgstr ""
+
+#: elementor/widgets/road-map.php:332
+#: elementor/widgets/road-map_advanced.php:154
+msgid "Research"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:393
+#: install-resource/class-tgm-plugin-activation.php:912
+#: install-resource/class-tgm-plugin-activation.php:2618
+#: install-resource/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:276
+msgid "Reward & Bonus"
+msgstr ""
+
+#: elementor/widgets/details.php:186
+msgid "Reward Program"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:97
+msgid "Rewards MeAchanism"
+msgstr ""
+
+#: inc/class-elementor.php:156 inc/class-elementor.php:685
+#: inc/class-elementor.php:1150 elementor/widgets/card.php:81
+#: elementor/widgets/card.php:128 elementor/widgets/sale-token.php:104
+#: elementor/widgets/sale-token.php:134 elementor/widgets/road-map.php:1007
+#: elementor/widgets/road-map.php:1619 elementor/widgets/road-map.php:2081
+#: elementor/widgets/road-map.php:3120 elementor/widgets/icon.php:1019
+#: elementor/widgets/menu-canvas.php:73 elementor/widgets/progress.php:408
+#: elementor/widgets/icon-list.php:516 elementor/widgets/details.php:94
+#: elementor/widgets/details.php:124 elementor/widgets/details.php:759
+#: elementor/widgets/video-popup.php:196
+#: elementor/widgets/button-download.php:79 elementor/widgets/countdown.php:909
+#: elementor/widgets/countdown.php:1130 elementor/widgets/countdown.php:1261
+#: elementor/widgets/heading.php:141 elementor/widgets/chart.php:265
+#: elementor/widgets/simple-image-box.php:117
+#: elementor/widgets/boxes-list.php:164 elementor/widgets/header-banner.php:298
+#: elementor/widgets/logo.php:89 elementor/widgets/text-box.php:77
+#: elementor/widgets/menu-nav.php:260 elementor/widgets/download-file.php:577
+#: elementor/widgets/team-slider.php:429 elementor/widgets/line.php:91
+#: elementor/widgets/button.php:117
+msgid "Right"
+msgstr ""
+
+#: inc/class-hook.php:222
+msgid "Right Sidebar"
+msgstr ""
+
+#: elementor/widgets/simple-image-carousel.php:260
+msgid "Right to Left"
+msgstr ""
+
+#: elementor/widgets/road-map.php:23 elementor/widgets/road-map.php:46
+#: elementor/widgets/road-map-2.php:48
+msgid "Road Map"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:23
+msgid "Road Map 2"
+msgstr ""
+
+#: elementor/widgets/road-map_advanced.php:21
+#: elementor/widgets/road-map_advanced.php:43
+msgid "Road Map Advanced"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:22
+#: elementor/widgets/road-map-slider.php:45
+msgid "Road Map Slider"
+msgstr ""
+
+#: elementor/widgets/button.php:428
+msgid "Rotate"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:303 elementor/widgets/icon-list.php:1096
+#: elementor/widgets/details.php:801
+msgid "Row Gap"
+msgstr ""
+
+#: elementor/widgets/sale-token.php:20
+msgid "Sale Token"
+msgstr ""
+
+#: inc/class-elementor.php:79
+msgid "Scale Up"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs_title.php:17
+msgid "Search"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs.php:71
+msgid "Search results for"
+msgstr ""
+
+#: template-parts/search.php:7
+msgid "Search Results for: "
+msgstr ""
+
+#: elementor/widgets/countdown.php:304 elementor/widgets/countdown.php:306
+#: elementor/widgets/countdown.php:307
+msgid "Second"
+msgstr ""
+
+#: elementor/widgets/countdown.php:771
+msgid "Second Color"
+msgstr ""
+
+#: elementor/widgets/countdown.php:150 elementor/widgets/countdown.php:319
+#: elementor/widgets/countdown.php:321 elementor/widgets/countdown.php:322
+msgid "Seconds"
+msgstr ""
+
+#: elementor/widgets/road-map.php:787
+msgid "Security & control over money"
+msgstr ""
+
+#: elementor/widgets/card-token.php:105
+msgid "Security and control over money"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:54 elementor/widgets/menu-footer.php:58
+#: elementor/widgets/menu-nav.php:50
+msgid "Select Menu"
+msgstr ""
+
+#: elementor/widgets/road-map.php:223 elementor/widgets/road-map.php:391
+#: elementor/widgets/road-map.php:553
+msgid "Separated by commas(,)"
+msgstr ""
+
+#: elementor/widgets/countdown.php:1046
+msgid "Separator"
+msgstr ""
+
+#: elementor/widgets/road-map.php:886 elementor/widgets/road-map.php:983
+msgid "Seperate"
+msgstr ""
+
+#: elementor/widgets/boxes-list.php:131
+msgid "Seperate Date"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:175
+#: elementor/widgets/simple-image-carousel.php:186
+#: elementor/widgets/road-map-slider.php:160
+#: elementor/widgets/team-slider.php:295 elementor/widgets/blog-slider.php:200
+msgid "Set how many slides are scrolled per swipe."
+msgstr ""
+
+#: template-parts/parts/tags.php:12
+msgid "Share: "
+msgstr ""
+
+#: elementor/widgets/road-map.php:187 elementor/widgets/road-map.php:355
+#: elementor/widgets/road-map.php:517 elementor/widgets/road-map.php:2910
+#: elementor/widgets/icon-list.php:173 elementor/widgets/icon-list.php:1304
+#: elementor/widgets/icon-list.php:1393 elementor/widgets/countdown.php:80
+#: elementor/widgets/countdown.php:119 elementor/widgets/countdown.php:130
+#: elementor/widgets/countdown.php:141 elementor/widgets/countdown.php:152
+#: elementor/widgets/countdown.php:163 elementor/widgets/countdown.php:175
+#: elementor/widgets/countdown.php:382 elementor/widgets/countdown.php:459
+#: elementor/widgets/heading.php:64 elementor/widgets/heading.php:162
+#: elementor/widgets/heading.php:249 elementor/widgets/chart.php:127
+#: elementor/widgets/ico-crypto.php:112 elementor/widgets/download-file.php:281
+#: elementor/widgets/download-file.php:466
+#: elementor/widgets/blog-slider.php:127 elementor/widgets/blog-slider.php:139
+#: elementor/widgets/blog-slider.php:151
+msgid "Show"
+msgstr ""
+
+#: elementor/widgets/download-file.php:464
+msgid "Show After"
+msgstr ""
+
+#: elementor/widgets/download-file.php:279
+msgid "Show Before"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:211
+msgid "Show Breadcrumbs"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:137
+msgid "Show Comment"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:149
+msgid "Show Content"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:125
+msgid "Show Date"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:3594
+msgid "Show Details"
+msgstr ""
+
+#: elementor/widgets/road-map-slider.php:233
+#: elementor/widgets/blog-slider.php:273
+msgid "Show Dots"
+msgstr ""
+
+#: elementor/widgets/icon.php:208 elementor/widgets/video-popup.php:169
+msgid "Show Info"
+msgstr ""
+
+#: elementor/widgets/road-map.php:185
+msgid "Show Item 1"
+msgstr ""
+
+#: elementor/widgets/road-map.php:353
+msgid "Show Item 2"
+msgstr ""
+
+#: elementor/widgets/road-map.php:515
+msgid "Show Item 3"
+msgstr ""
+
+#: elementor/widgets/countdown.php:161
+msgid "Show Label"
+msgstr ""
+
+#: elementor/widgets/countdown.php:340
+msgid "Show Message"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:262
+#: elementor/widgets/road-map-slider.php:247
+#: elementor/widgets/team-slider.php:368 elementor/widgets/blog-slider.php:287
+msgid "Show Nav"
+msgstr ""
+
+#: elementor/widgets/progress.php:184
+msgid "Show Notes"
+msgstr ""
+
+#: elementor/widgets/progress.php:160
+msgid "Show Percent"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:82
+msgid "Show Percentage"
+msgstr ""
+
+#: elementor/widgets/progress.php:172
+msgid "Show Point"
+msgstr ""
+
+#: elementor/widgets/countdown.php:173
+msgid "Show Separator"
+msgstr ""
+
+#: elementor/widgets/progress.php:138 elementor/widgets/header-banner.php:139
+msgid "Show Title"
+msgstr ""
+
+#: elementor/widgets/countdown.php:84
+msgid "Show/Hide if time = 0."
+msgstr ""
+
+#: inc/class-customize.php:374
+msgid "Sidebar Width (px)"
+msgstr ""
+
+#: elementor/widgets/simple-image-box.php:20
+msgid "Simple Image Box"
+msgstr ""
+
+#: elementor/widgets/simple-image-carousel.php:20
+#: elementor/widgets/simple-image-carousel.php:360
+msgid "Simple Image Carousel"
+msgstr ""
+
+#: elementor/widgets/card-image.php:102
+msgid "Simplified payment verification"
+msgstr ""
+
+#: inc/class-customize.php:564
+msgid "Single"
+msgstr ""
+
+#: elementor/widgets/card.php:449 elementor/widgets/team.php:869
+#: elementor/widgets/progress.php:540 elementor/widgets/icon-list.php:1220
+#: elementor/widgets/team-slider-2.php:650 elementor/widgets/icon-audio.php:159
+#: elementor/widgets/boxes-list.php:589
+#: elementor/widgets/road-map-slider.php:759
+#: elementor/widgets/road-map-slider.php:960 elementor/widgets/text-box.php:144
+#: elementor/widgets/team-slider.php:926 elementor/widgets/team-slider.php:1072
+#: elementor/widgets/blog-slider.php:1048
+#: elementor/widgets/blog-slider.php:1240
+msgid "Size"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:173
+#: elementor/widgets/simple-image-carousel.php:184
+#: elementor/widgets/road-map-slider.php:158
+#: elementor/widgets/team-slider.php:293 elementor/widgets/blog-slider.php:198
+msgid "Slides to Scroll"
+msgstr ""
+
+#: elementor/widgets/road-map.php:114 elementor/widgets/road-map.php:254
+#: elementor/widgets/road-map.php:293 elementor/widgets/road-map.php:422
+#: elementor/widgets/road-map.php:461 elementor/widgets/road-map.php:584
+#: elementor/widgets/road-map.php:623 elementor/widgets/road-map.php:735
+#: elementor/widgets/road-map.php:1072
+#: elementor/widgets/road-map_advanced.php:113
+#: elementor/widgets/road-map-2.php:153
+msgid "Slow"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:253
+#: elementor/widgets/simple-image-carousel.php:251
+#: elementor/widgets/road-map-slider.php:224
+#: elementor/widgets/team-slider.php:359 elementor/widgets/blog-slider.php:264
+msgid "Smart Speed"
+msgstr ""
+
+#: elementor/widgets/team.php:777 elementor/widgets/team-slider.php:910
+msgid "Social"
+msgstr ""
+
+#: elementor/widgets/team.php:154 elementor/widgets/author-box.php:132
+msgid "Social Icons"
+msgstr ""
+
+#: elementor/widgets/progress.php:233
+msgid "Soft Cap"
+msgstr ""
+
+#: elementor/widgets/progress.php:307
+msgid "Soft cap"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: template-parts/search.php:29
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: template-parts/page.php:34
+msgid "Sorry, no pages matched your criteria."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2633
+#: elementor/widgets/video.php:65
+msgid "Source"
+msgstr ""
+
+#: elementor/widgets/card-image.php:185 elementor/widgets/countdown.php:880
+#: elementor/widgets/card-token.php:183 elementor/widgets/road-map-2.php:845
+msgid "Space Between"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1930
+msgid "Space Between Item"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:1040 elementor/widgets/image-gallery.php:128
+msgid "Spacing"
+msgstr ""
+
+#: inc/class-elementor.php:1708
+msgid "Special SVG"
+msgstr ""
+
+#: elementor/widgets/simple-image-carousel.php:164
+msgid "stagePadding"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2639
+msgid "Status"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:271
+msgid "Stay with Friend"
+msgstr ""
+
+#: inc/class-customize.php:232
+msgid ""
+"Step 1: Insert font-face in style.css file: Refer https://www.w3schools."
+"com/cssref/css3_pr_font-face_rule.asp. Step 2: Insert font-family and font-"
+"weight like format: \n"
+"\t\t\t\t\t\t\t[\"Perpetua\", \"Regular:Bold:Italic:Light\"] | [\"Name-Font\","
+" \"Regular:Bold:Italic:Light\"]. Step 3: Refresh customize page to display "
+"new font in dropdown font field."
+msgstr ""
+
+#: elementor/widgets/logo.php:240
+msgid "Sticky Logo"
+msgstr ""
+
+#: elementor/widgets/logo.php:277
+msgid "Sticky Logo Height"
+msgstr ""
+
+#: elementor/widgets/logo.php:257
+msgid "Sticky Logo Width"
+msgstr ""
+
+#: elementor/widgets/text-background.php:79
+msgid "Stroke Color"
+msgstr ""
+
+#: elementor/widgets/menu-canvas.php:89
+msgid "Style"
+msgstr ""
+
+#: elementor/widgets/progress.php:743
+msgid "Sub Color"
+msgstr ""
+
+#: elementor/widgets/menu-footer.php:170 elementor/widgets/menu-nav.php:132
+msgid "Sub Menu"
+msgstr ""
+
+#: elementor/widgets/team.php:92 elementor/widgets/team.php:694
+#: elementor/widgets/progress.php:731
+msgid "Sub Title"
+msgstr ""
+
+#: elementor/widgets/progress.php:95
+msgid "Sub-Title Left"
+msgstr ""
+
+#: elementor/widgets/progress.php:124
+msgid "Sub-Title Right"
+msgstr ""
+
+#: inc/class-elementor.php:1684
+msgid "SVG Color"
+msgstr ""
+
+#: inc/class-elementor.php:1696
+msgid "SVG Color Hover"
+msgstr ""
+
+#: elementor/widgets/simple-image-carousel.php:115
+msgid "Tabs"
+msgstr ""
+
+#: template-parts/parts/breadcrumbs_title.php:25
+msgid "Tags"
+msgstr ""
+
+#: elementor/widgets/progress.php:112
+msgid "Target - "
+msgstr ""
+
+#: elementor/widgets/team.php:20
+msgid "Team"
+msgstr ""
+
+#: elementor/widgets/details.php:194
+msgid "Team & Advisor"
+msgstr ""
+
+#: elementor/widgets/team-slider.php:21 elementor/widgets/team-slider.php:44
+msgid "Team Slider"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:22
+#: elementor/widgets/team-slider-2.php:47
+msgid "Team Slider 2"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:94
+msgid "Terms Of Coin Sale"
+msgstr ""
+
+#: inc/class-customize.php:290 elementor/widgets/road-map.php:833
+#: elementor/widgets/road-map.php:930 elementor/widgets/road-map.php:3019
+#: elementor/widgets/road-map.php:3322 elementor/widgets/icon.php:86
+#: elementor/widgets/icon.php:689 elementor/widgets/icon.php:819
+#: elementor/widgets/progress.php:196 elementor/widgets/progress.php:252
+#: elementor/widgets/text-background.php:51 elementor/widgets/heading.php:73
+#: elementor/widgets/road-map_advanced.php:627
+msgid "Text"
+msgstr ""
+
+#: elementor/widgets/text-background.php:20
+msgid "Text Background"
+msgstr ""
+
+#: elementor/widgets/text-box.php:18 elementor/widgets/text-box.php:39
+msgid "Text Box"
+msgstr ""
+
+#: inc/class-customize.php:86
+msgid "Text Font"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:116
+msgid "Text Read More"
+msgstr ""
+
+#: elementor/widgets/heading.php:304 elementor/widgets/heading.php:763
+#: elementor/widgets/button.php:323
+msgid "Text Shadow"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:760
+msgid "Text Style"
+msgstr ""
+
+#. %s: version number
+#: install-resource/class-tgm-plugin-activation.php:2067
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:353
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: install-resource/class-tgm-plugin-activation.php:395
+#: install-resource/class-tgm-plugin-activation.php:3037
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:371
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: install-resource/class-tgm-plugin-activation.php:365
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: install-resource/class-tgm-plugin-activation.php:3592
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#. 1: plugin name.
+#: install-resource/class-tgm-plugin-activation.php:3588
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:3600
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:89
+msgid ""
+"The platform helps investors to make easy to purchase and sell their tokens"
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:94
+msgid "The process of taking into account the collective opinion of a group"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:1022
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: elementor/widgets/ico-crypto.php:99
+msgid "The system pay a bonus for excellent individuals"
+msgstr ""
+
+#: elementor/widgets/card-image.php:93
+msgid "The timestamp server is top notch"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:359
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: elementor/widgets/card-image.php:80 elementor/widgets/card-token.php:78
+#: elementor/widgets/card-token.php:91
+msgid ""
+"There's no need to sign up, you can use a mobile device to pay with the most "
+"simple steps"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:119
+#: elementor/widgets/team-slider.php:211
+msgid "Theresa Webb"
+msgstr ""
+
+#: inc/class-customize.php:439 inc/class-customize.php:467
+msgid "This isn't effect in Blog"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:347
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: install-resource/class-tgm-plugin-activation.php:341
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: elementor/widgets/road-map-slider.php:73
+msgid "Timeline"
+msgstr ""
+
+#: elementor/widgets/road-map.php:91 elementor/widgets/road-map.php:231
+#: elementor/widgets/road-map.php:399 elementor/widgets/road-map.php:561
+#: elementor/widgets/road-map.php:1049
+#: elementor/widgets/road-map_advanced.php:90
+#: elementor/widgets/road-map-2.php:130
+msgid "Timeline Done"
+msgstr ""
+
+#: elementor/widgets/card-image.php:92
+msgid "Timestamp server"
+msgstr ""
+
+#: elementor/widgets/card.php:96 elementor/widgets/card.php:566
+#: elementor/widgets/team.php:83 elementor/widgets/team.php:611
+#: elementor/widgets/road-map.php:212 elementor/widgets/road-map.php:380
+#: elementor/widgets/road-map.php:542 elementor/widgets/road-map.php:705
+#: elementor/widgets/road-map.php:824 elementor/widgets/road-map.php:921
+#: elementor/widgets/road-map.php:2180 elementor/widgets/road-map.php:2897
+#: elementor/widgets/road-map.php:3244 elementor/widgets/card-image.php:68
+#: elementor/widgets/card-image.php:363 elementor/widgets/progress.php:65
+#: elementor/widgets/progress.php:642 elementor/widgets/icon-list.php:76
+#: elementor/widgets/icon-list.php:237 elementor/widgets/icon-list.php:436
+#: elementor/widgets/icon-list.php:1283 elementor/widgets/details.php:62
+#: elementor/widgets/details.php:143 elementor/widgets/details.php:921
+#: elementor/widgets/button-download.php:49
+#: elementor/widgets/button-download.php:267
+#: elementor/widgets/countdown.php:380 elementor/widgets/countdown.php:391
+#: elementor/widgets/countdown.php:1230 elementor/widgets/heading.php:53
+#: elementor/widgets/heading.php:194 elementor/widgets/ico-crypto.php:64
+#: elementor/widgets/ico-crypto.php:226 elementor/widgets/boxes-list.php:71
+#: elementor/widgets/boxes-list.php:397
+#: elementor/widgets/road-map_advanced.php:71
+#: elementor/widgets/road-map_advanced.php:563
+#: elementor/widgets/text-box.php:47 elementor/widgets/text-box.php:199
+#: elementor/widgets/video.php:141 elementor/widgets/video.php:246
+#: elementor/widgets/download-file.php:71
+#: elementor/widgets/download-file.php:644 elementor/widgets/card-token.php:65
+#: elementor/widgets/card-token.php:317 elementor/widgets/blog-slider.php:92
+#: elementor/widgets/blog-slider.php:603 elementor/widgets/button.php:56
+#: elementor/widgets/button.php:240
+msgid "Title"
+msgstr ""
+
+#: inc/class-elementor.php:1393
+msgid "Title Active"
+msgstr ""
+
+#: elementor/widgets/road-map.php:2913
+msgid "Title background linear Gradient"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1847 elementor/widgets/header-banner.php:149
+msgid "Title Color"
+msgstr ""
+
+#: elementor/widgets/team.php:144 elementor/widgets/author-box.php:122
+msgid "Title Icon"
+msgstr ""
+
+#: elementor/widgets/progress.php:80
+msgid "Title Left"
+msgstr ""
+
+#: elementor/widgets/road-map.php:1872
+msgid "Title Margin"
+msgstr ""
+
+#: inc/class-elementor.php:994 inc/class-elementor.php:1364
+msgid "Title Options"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:165
+msgid "Title Padding"
+msgstr ""
+
+#: elementor/widgets/progress.php:109
+msgid "Title Right"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:199
+msgid "Title Typo"
+msgstr ""
+
+#: elementor/widgets/road-map.php:814 elementor/widgets/road-map.php:911
+#: elementor/widgets/boxes-list.php:61
+msgid "To"
+msgstr ""
+
+#. 1: number of plugins.
+#: install-resource/class-tgm-plugin-activation.php:2485
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. 1: number of plugins.
+#: install-resource/class-tgm-plugin-activation.php:2477
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: elementor/widgets/video.php:477
+msgid ""
+"To view this video please enable JavaScript, and consider upgrading to a\n"
+"\t\t\t\t\t            web browser that"
+msgstr ""
+
+#: elementor/widgets/road-map.php:500
+#: elementor/widgets/road-map_advanced.php:175
+msgid "Token sale"
+msgstr ""
+
+#: inc/class-elementor.php:719 inc/class-elementor.php:933
+#: inc/class-elementor.php:1119 elementor/widgets/road-map.php:2401
+#: elementor/widgets/icon.php:987 elementor/widgets/icon.php:1138
+#: elementor/widgets/icon.php:1221 elementor/widgets/progress.php:569
+#: elementor/widgets/progress.php:841 elementor/widgets/progress.php:911
+#: elementor/widgets/progress.php:1022 elementor/widgets/icon-list.php:212
+#: elementor/widgets/icon-list.php:668 elementor/widgets/details.php:500
+#: elementor/widgets/countdown.php:189 elementor/widgets/countdown.php:550
+#: elementor/widgets/heading.php:176 elementor/widgets/heading.php:346
+#: elementor/widgets/heading.php:583 elementor/widgets/road-map-slider.php:873
+#: elementor/widgets/download-file.php:358
+#: elementor/widgets/blog-slider.php:1162
+msgid "Top"
+msgstr ""
+
+#: elementor/widgets/team-slider-2.php:689 elementor/widgets/video.php:342
+msgid "Top Position"
+msgstr ""
+
+#: elementor/widgets/blog-slider.php:77
+msgid "Total Number Of Posts"
+msgstr ""
+
+#: elementor/widgets/team.php:159 elementor/widgets/author-box.php:137
+msgid "Twitter"
+msgstr ""
+
+#: inc/class-customize.php:501
+#: install-resource/class-tgm-plugin-activation.php:2634
+#: elementor/widgets/card.php:48 elementor/widgets/team.php:52
+#: elementor/widgets/sale-token.php:50 elementor/widgets/road-map.php:53
+#: elementor/widgets/icon.php:51 elementor/widgets/icon.php:109
+#: elementor/widgets/progress.php:52 elementor/widgets/icon-list.php:50
+#: elementor/widgets/details.php:48 elementor/widgets/choice-language.php:60
+#: elementor/widgets/countdown.php:51 elementor/widgets/heading.php:171
+#: elementor/widgets/team-slider-2.php:54 elementor/widgets/chart.php:53
+#: elementor/widgets/simple-image-carousel.php:52
+#: elementor/widgets/download-file.php:47 elementor/widgets/road-map-2.php:55
+#: elementor/widgets/button.php:89
+msgid "Type"
+msgstr ""
+
+#: elementor/widgets/card.php:51 elementor/widgets/team.php:55
+#: elementor/widgets/sale-token.php:53 elementor/widgets/road-map.php:56
+#: elementor/widgets/icon.php:54 elementor/widgets/progress.php:55
+#: elementor/widgets/icon-list.php:53 elementor/widgets/details.php:51
+#: elementor/widgets/choice-language.php:63
+#: elementor/widgets/team-slider-2.php:57
+#: elementor/widgets/simple-image-carousel.php:55
+#: elementor/widgets/download-file.php:50 elementor/widgets/road-map-2.php:58
+#: elementor/widgets/blog-slider.php:304
+msgid "Type 1"
+msgstr ""
+
+#: elementor/widgets/card.php:52 elementor/widgets/team.php:56
+#: elementor/widgets/sale-token.php:54 elementor/widgets/road-map.php:57
+#: elementor/widgets/icon.php:55 elementor/widgets/progress.php:56
+#: elementor/widgets/icon-list.php:54 elementor/widgets/details.php:52
+#: elementor/widgets/choice-language.php:64
+#: elementor/widgets/team-slider-2.php:58
+#: elementor/widgets/simple-image-carousel.php:56
+#: elementor/widgets/download-file.php:51 elementor/widgets/road-map-2.php:59
+#: elementor/widgets/blog-slider.php:305
+msgid "Type 2"
+msgstr ""
+
+#: elementor/widgets/card.php:53 elementor/widgets/team.php:57
+#: elementor/widgets/road-map.php:58 elementor/widgets/icon.php:56
+#: elementor/widgets/icon-list.php:55 elementor/widgets/details.php:53
+#: elementor/widgets/road-map-2.php:60
+msgid "Type 3"
+msgstr ""
+
+#: elementor/widgets/card.php:54 elementor/widgets/team.php:58
+#: elementor/widgets/road-map.php:59
+msgid "Type 4"
+msgstr ""
+
+#: elementor/widgets/road-map.php:60
+msgid "Type 5"
+msgstr ""
+
+#: elementor/widgets/road-map.php:61
+msgid "Type 6"
+msgstr ""
+
+#: elementor/widgets/download-file.php:84
+msgid "Type your description here"
+msgstr ""
+
+#: elementor/widgets/download-file.php:74
+msgid "Type your title here"
+msgstr ""
+
+#: inc/class-customize.php:57
+msgid "Typography"
+msgstr ""
+
+#: elementor/widgets/video.php:58
+msgid "Unique id in each video element"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2808
+msgid "Update"
+msgstr ""
+
+#. %2$s: plugin name in screen reader markup
+#: install-resource/class-tgm-plugin-activation.php:2693
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#. 1: number of plugins.
+#: install-resource/class-tgm-plugin-activation.php:2481
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: install-resource/class-tgm-plugin-activation.php:2418
+msgid "Update recommended"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#. 1: plugin name, 2: action number 3: total number of actions.
+#: install-resource/class-tgm-plugin-activation.php:3583
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. %s: plugin name.
+#: install-resource/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2769
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:53
+msgid "URL Audio"
+msgstr ""
+
+#: elementor/widgets/icon.php:75 elementor/widgets/video-popup.php:65
+#: elementor/widgets/video.php:93 elementor/widgets/video.php:96
+msgid "URL Video"
+msgstr ""
+
+#: elementor/widgets/card-image.php:103
+msgid "verify payment without running a full node"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2638
+msgid "Version"
+msgstr ""
+
+#: elementor/widgets/video-popup.php:216 elementor/widgets/video.php:20
+#: elementor/widgets/video.php:366
+msgid "Video"
+msgstr ""
+
+#: elementor/widgets/icon.php:88
+msgid "Video intro"
+msgstr ""
+
+#: elementor/widgets/icon.php:126 elementor/widgets/video-popup.php:87
+#: elementor/widgets/video.php:168
+msgid "Video Options"
+msgstr ""
+
+#: elementor/widgets/video.php:107
+msgid "Video Overlay"
+msgstr ""
+
+#: elementor/widgets/video-popup.php:21
+msgid "Video Popup"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:76
+msgid "Wave Color"
+msgstr ""
+
+#: elementor/widgets/card-token.php:106
+msgid ""
+"We can provide high levels of security that allows the user to keep control "
+"over their money"
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:217
+msgid ""
+"We will develop the rarity tools, implement premium features and suggestions "
+"from users."
+msgstr ""
+
+#: elementor/widgets/road-map-2.php:211
+msgid ""
+"We will have new  members in the team to gather more ideas and develop our "
+"collection."
+msgstr ""
+
+#: elementor/widgets/line.php:126
+msgid "Weight"
+msgstr ""
+
+#: elementor/widgets/icon-list.php:90
+msgid "White Paper"
+msgstr ""
+
+#: elementor/widgets/download-file.php:73
+msgid "White paper"
+msgstr ""
+
+#: inc/class-hook.php:335
+msgid "Wide"
+msgstr ""
+
+#: inc/class-customize.php:393
+msgid "Wide Site"
+msgstr ""
+
+#: install-resource/active-plugins.php:28
+msgid "Widget importer exporter"
+msgstr ""
+
+#: inc/class-elementor.php:847 inc/class-elementor.php:1182
+#: inc/class-elementor.php:1501 elementor/widgets/card.php:673
+#: elementor/widgets/road-map.php:2472 elementor/widgets/road-map.php:2769
+#: elementor/widgets/icon.php:483 elementor/widgets/icon.php:923
+#: elementor/widgets/card-image.php:254 elementor/widgets/progress.php:363
+#: elementor/widgets/icon-list.php:598 elementor/widgets/icon-list.php:779
+#: elementor/widgets/details.php:432 elementor/widgets/details.php:875
+#: elementor/widgets/video-popup.php:224 elementor/widgets/video-popup.php:410
+#: elementor/widgets/countdown.php:480 elementor/widgets/countdown.php:611
+#: elementor/widgets/countdown.php:818 elementor/widgets/countdown.php:1143
+#: elementor/widgets/heading.php:635 elementor/widgets/team-slider-2.php:311
+#: elementor/widgets/chart.php:279 elementor/widgets/ico-crypto.php:162
+#: elementor/widgets/road-map-slider.php:1030
+#: elementor/widgets/download-file.php:132
+#: elementor/widgets/download-file.php:290
+#: elementor/widgets/download-file.php:475 elementor/widgets/card-token.php:252
+#: elementor/widgets/road-map-2.php:528 elementor/widgets/team-slider.php:549
+#: elementor/widgets/line.php:48 elementor/widgets/blog-slider.php:461
+#: elementor/widgets/blog-slider.php:1446
+#: elementor/widgets/blog-slider.php:1534
+msgid "Width"
+msgstr ""
+
+#: inc/class-widgets.php:33 inc/class-widgets.php:35
+msgid "WooCommerce Sidebar"
+msgstr ""
+
+#: install-resource/class-tgm-plugin-activation.php:2377
+msgid "WordPress Repository"
+msgstr ""
+
+#: elementor/widgets/icon-audio.php:175
+msgid "Wrapper"
+msgstr ""
+
+#: inc/class-customize.php:325 elementor/widgets/road-map.php:93
+#: elementor/widgets/road-map.php:233 elementor/widgets/road-map.php:401
+#: elementor/widgets/road-map.php:563 elementor/widgets/road-map.php:1051
+#: elementor/widgets/icon.php:140 elementor/widgets/icon.php:154
+#: elementor/widgets/icon.php:168 elementor/widgets/icon.php:182
+#: elementor/widgets/icon.php:196 elementor/widgets/icon.php:210
+#: elementor/widgets/details.php:242 elementor/widgets/details.php:253
+#: elementor/widgets/video-popup.php:101 elementor/widgets/video-popup.php:115
+#: elementor/widgets/video-popup.php:129 elementor/widgets/video-popup.php:143
+#: elementor/widgets/video-popup.php:157 elementor/widgets/video-popup.php:171
+#: elementor/widgets/team-slider-2.php:187
+#: elementor/widgets/team-slider-2.php:201
+#: elementor/widgets/team-slider-2.php:215
+#: elementor/widgets/team-slider-2.php:243
+#: elementor/widgets/team-slider-2.php:266
+#: elementor/widgets/simple-image-carousel.php:198
+#: elementor/widgets/simple-image-carousel.php:213
+#: elementor/widgets/simple-image-carousel.php:227
+#: elementor/widgets/simple-image-carousel.php:264
+#: elementor/widgets/road-map_advanced.php:92
+#: elementor/widgets/road-map-slider.php:172
+#: elementor/widgets/road-map-slider.php:186
+#: elementor/widgets/road-map-slider.php:200
+#: elementor/widgets/road-map-slider.php:237
+#: elementor/widgets/road-map-slider.php:251 elementor/widgets/video.php:118
+#: elementor/widgets/video.php:182 elementor/widgets/video.php:196
+#: elementor/widgets/video.php:210 elementor/widgets/video.php:224
+#: elementor/widgets/road-map-2.php:86 elementor/widgets/road-map-2.php:132
+#: elementor/widgets/team-slider.php:307 elementor/widgets/team-slider.php:321
+#: elementor/widgets/team-slider.php:335 elementor/widgets/team-slider.php:372
+#: elementor/widgets/blog-slider.php:212 elementor/widgets/blog-slider.php:226
+#: elementor/widgets/blog-slider.php:240 elementor/widgets/blog-slider.php:277
+#: elementor/widgets/blog-slider.php:291 elementor/widgets/blog-slider.php:452
+msgid "Yes"
+msgstr ""
+
+#: elementor/widgets/header-banner.php:123
+msgid "You can add background image in Advanced Tab"
+msgstr ""
+
+#: elementor/widgets/card-token.php:96
+msgid ""
+"You can buy tokens how much you want without paying any transaction fee for "
+"our system"
+msgstr ""
+
+#: elementor/widgets/card.php:109 elementor/widgets/road-map.php:770
+#: elementor/widgets/road-map.php:776 elementor/widgets/road-map.php:782
+#: elementor/widgets/road-map.php:788
+msgid "You can use a mobile device to pay with simple steps"
+msgstr ""
+
+#: template-parts/parts/comment.php:21
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: elementor/widgets/video.php:69
+msgid "YouTube"
+msgstr ""
+
+#: elementor/widgets/video-popup.php:68
+msgid "YouTube URL"
+msgstr ""
